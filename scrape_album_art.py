@@ -461,7 +461,15 @@ def main():
     parser.add_argument("--force", action="store_true", help="ignore cache, re-download art")
     parser.add_argument("--keep-all", action="store_true",
                         help="disable the live-album and non-English filters")
+    parser.add_argument("--rebuild", action="store_true",
+                        help="overwrite curated data: drops hand-added albums and renumbers ids")
     args = parser.parse_args()
+
+    if not args.rebuild and DATA_JSON.exists():
+        existing = json.loads(DATA_JSON.read_text(encoding="utf-8")).get("albums", [])
+        if any("category" in a for a in existing):
+            sys.exit("album_data.json holds hand-curated albums and categories that this "
+                     "scraper would discard. See README; pass --rebuild to do it anyway.")
 
     OUT_DIR.mkdir(exist_ok=True)
     session = requests.Session()
