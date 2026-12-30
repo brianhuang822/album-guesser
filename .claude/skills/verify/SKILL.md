@@ -13,7 +13,7 @@ Fully static site — no build step.
 python3 -m http.server 8631 &   # serve repo root
 ```
 
-Game: `http://localhost:8631/index.html?id=1` (rank 1 exists; ranks are 1–219 with gaps).
+Game: `http://localhost:8631/index.html?id=1` (rank 1 exists; ids have gaps; each belongs to one genre category).
 Answer page: `http://localhost:8631/answer.html?id=1`.
 
 ## Drive (headless Chromium)

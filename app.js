@@ -5,6 +5,17 @@ const PLAYED_KEY = "albumGuesserPlayed";
 const TIMER_KEY = "albumGuesserClueSeconds";
 const LIVE_KEY = "albumGuesserLive";
 
+// Genre picker, in menu order. Keys match "category" in album_data.json.
+const DEFAULT_CATEGORY = "pop"; // the English-language mainstream
+const CATEGORIES = {
+  pop: "Pop",
+  latin: "Latin",
+  kpop: "K-Pop",
+  indian: "Bollywood & Indian",
+  brazil: "Brazilian",
+  world: "World",
+};
+
 const SPOTIFY_ICON =
   '<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
   '<path fill="currentColor" d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></svg>';
@@ -16,6 +27,16 @@ async function loadAlbums() {
   const byRank = new Map();
   for (const album of data.albums) byRank.set(album.rank, album);
   return byRank;
+}
+
+function categoryOf(album) {
+  return album?.category ?? DEFAULT_CATEGORY;
+}
+
+function ranksIn(albums, category) {
+  return [...albums.values()]
+    .filter((a) => categoryOf(a) === category)
+    .map((a) => a.rank);
 }
 
 function currentId() {
@@ -72,6 +93,10 @@ function getPlayed() {
 function markPlayed(rank) {
   const played = getPlayed();
   played.add(rank);
+  savePlayed(played);
+}
+
+function savePlayed(played) {
   try {
     localStorage.setItem(PLAYED_KEY, JSON.stringify([...played]));
   } catch {
@@ -220,23 +245,39 @@ async function initGame() {
   const id = currentId();
   const albums = await loadAlbums();
 
+  // The genre in play is simply the current album's, so a shared link
+  // always opens in the right genre and Random stays inside it.
+  const category = categoryOf(albums.get(id));
+
   // Random avoids albums already revealed on this device; once every
-  // album has been played, the history resets and the cycle starts over.
-  document.getElementById("random").addEventListener("click", () => {
-    const ranks = [...albums.keys()];
+  // album in the genre has been played, that genre starts over.
+  function playRandom(cat) {
+    const ranks = ranksIn(albums, cat);
     const played = getPlayed();
     let pool = ranks.filter((r) => r !== id && !played.has(r));
     if (pool.length === 0) {
-      localStorage.removeItem(PLAYED_KEY);
+      ranks.forEach((r) => played.delete(r));
+      savePlayed(played);
       pool = ranks.filter((r) => r !== id);
     }
     if (pool.length === 0) return;
     navigate("?id=" + pool[Math.floor(Math.random() * pool.length)]);
-  });
+  }
+  document
+    .getElementById("random")
+    .addEventListener("click", () => playRandom(category));
+
+  const genreSelect = document.getElementById("genre");
+  for (const [key, label] of Object.entries(CATEGORIES)) {
+    genreSelect.append(new Option(label, key));
+  }
+  genreSelect.value = category;
+  genreSelect.addEventListener("change", () => playRandom(genreSelect.value));
 
   if (id === null) {
     // No id: play the album of the day. Hash of the local date, so
-    // everyone visiting the bare URL gets the same album (Wordle-style).
+    // everyone visiting the bare URL gets the same album (Wordle-style),
+    // always from the default genre.
     const d = new Date();
     const key = `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
     let h = 2166136261;
@@ -244,7 +285,7 @@ async function initGame() {
       h ^= ch.charCodeAt(0);
       h = Math.imul(h, 16777619);
     }
-    const ranks = [...albums.keys()].sort((a, b) => a - b);
+    const ranks = ranksIn(albums, DEFAULT_CATEGORY).sort((a, b) => a - b);
     document.body.classList.add("leaving");
     location.replace("?id=" + ranks[(h >>> 0) % ranks.length]);
     return;
@@ -543,8 +584,10 @@ async function initGame() {
     document.querySelector(".share-row").append(btn);
   }
 
-  /* Guess bar with autocomplete over "Artist – Album". */
+  /* Guess bar with autocomplete over "Artist – Album", limited to the
+     genre in play. */
   const options = [...albums.values()]
+    .filter((a) => categoryOf(a) === category)
     .map((a) => `${a.artist} – ${a.album}`)
     .sort((a, b) => a.localeCompare(b));
   const answerKey = normalize(`${album.artist} – ${album.album}`);
@@ -662,7 +705,7 @@ async function initGame() {
   // truthy and would show the "Correct!" banner on a manual reveal.
   revealBtn.addEventListener("click", () => reveal());
   document.addEventListener("keydown", (e) => {
-    if (e.target instanceof Element && e.target.matches("input")) return;
+    if (e.target instanceof Element && e.target.matches("input, select")) return;
     // Modifier combos are browser chords — Ctrl+R must reload, not reveal.
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === "ArrowRight" || e.key === " ") {
@@ -732,6 +775,7 @@ async function initAnswer() {
   document.getElementById("artist").textContent = album.artist;
   const cells = {
     rank: album.rank,
+    category: CATEGORIES[categoryOf(album)],
     genre: album.genre,
     "album clue": wordShape(album.album),
     "artist clue": wordShape(album.artist),
