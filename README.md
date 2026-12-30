@@ -12,12 +12,12 @@ progressively revealed clues. Host it on GitHub Pages — no build step, no back
 - **Game screen** (share/project this): `index.html?id=<rank>`
   - **Next clue** (or `→`/`Space`) advances through 9 clues:
     pixelated 3×3 → 10×10 → 30×30 → 60×60 → streams → year → genre → album initials → artist initials
-  - **Reveal** (top-right, or `R`) shows the full cover, answer, and Spotify links
-  - A countdown per clue (default 10s, adjustable in the top-left box)
+  - **Reveal** (or `R`) shows the full cover, answer, and Spotify links
+  - A countdown per clue (default 10s, adjustable in settings)
     auto-advances to the next clue when it reaches zero
-  - **Genre** (menu next to Random) switches between Pop (the default: all
-    English-language albums), Latin, K-Pop, Bollywood & Indian, Brazilian and
-    World, and jumps to a random album there. Random and the guess
+  - **Genre** (menu next to Random) switches between Pop (the default), Hip-Hop,
+    R&B, Rock, Indie & Alternative, Dance, Country, Latin, K-Pop, Bollywood &
+    Indian, Brazilian, World and All genres (`&genre=all`), and jumps to a random album there. Random and the guess
     autocomplete stay within the genre; the album of the day is always Pop
   - **Random** jumps to an album not yet played on this device (tracked in
     localStorage; a genre resets once all its albums have been played)
@@ -29,15 +29,16 @@ progressively revealed clues. Host it on GitHub Pages — no build step, no back
 - **Answer screen** (private, e.g. on your phone): `answer.html?id=<rank>`
   shows the full answer, cover, and the exact clue strings for that rank
 
-The rank input in the top-right corner of either page jumps to any album.
+The album number shown beside the clue count (`#493`) is what to enter on the
+answer page. To jump to any album, use settings on the game screen or the box
+on the answer page.
 
 ## Data pipeline
 
 `rank` in `album_data.json` is the album's permanent id (shared links and play
 history use it), so never renumber. To add an album, append an entry with the
-next unused `rank`, a `category` (`pop`, `latin`, `kpop`, `indian`, `brazil` or
-`world`; labels live in `CATEGORIES` in `app.js`) and a cover in
-`album_art_web/`. Ids above 300, and everything outside Pop, were hand-picked
+next unused `rank`, a `category` (a key of `CATEGORIES` in `app.js`) and a cover in
+`album_art_web/`. Ids above 300, and all non-English albums, were hand-picked
 from the kworb top 700 this way.
 
 - `scrape_album_art.py` builds `album_data.json` and downloads full-res covers

@@ -6,9 +6,16 @@ const TIMER_KEY = "albumGuesserClueSeconds";
 const LIVE_KEY = "albumGuesserLive";
 
 // Genre picker, in menu order. Keys match "category" in album_data.json.
-const DEFAULT_CATEGORY = "pop"; // the English-language mainstream
+const DEFAULT_CATEGORY = "pop";
+const MIX = "all"; // pseudo-genre: draw from everything (?genre=all)
 const CATEGORIES = {
   pop: "Pop",
+  hiphop: "Hip-Hop",
+  rnb: "R&B",
+  rock: "Rock",
+  indie: "Indie & Alternative",
+  dance: "Dance",
+  country: "Country",
   latin: "Latin",
   kpop: "K-Pop",
   indian: "Bollywood & Indian",
@@ -35,7 +42,7 @@ function categoryOf(album) {
 
 function ranksIn(albums, category) {
   return [...albums.values()]
-    .filter((a) => categoryOf(a) === category)
+    .filter((a) => category === MIX || categoryOf(a) === category)
     .map((a) => a.rank);
 }
 
@@ -136,6 +143,15 @@ function blankAndGo(action) {
   setTimeout(go, 150); // a stalled frame must never block navigation
 }
 
+function isMix() {
+  return new URLSearchParams(location.search).get("genre") === MIX;
+}
+
+// Search string for an album, staying in the all-genres mix if we're in it.
+function albumQuery(id, mix = isMix()) {
+  return "?id=" + id + (mix ? "&genre=" + MIX : "");
+}
+
 function navigate(query) {
   blankAndGo(() => (location.search = query));
 }
@@ -161,13 +177,38 @@ function setupJump() {
   const input = document.getElementById("jump-input");
   const go = () => {
     const id = Number.parseInt(input.value, 10);
-    if (Number.isFinite(id)) navigate("?id=" + id);
+    if (Number.isFinite(id)) navigate(albumQuery(id));
   };
   document.getElementById("jump-go").addEventListener("click", go);
   input.addEventListener("keydown", (e) => {
     if (e.key === "Enter") go();
     e.stopPropagation();
   });
+}
+
+// Small popover for the things you rarely touch mid-round.
+function setupSettings() {
+  const btn = document.getElementById("settings-toggle");
+  const box = document.getElementById("settings");
+  const show = (open) => {
+    box.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  };
+  btn.addEventListener("click", () => show(box.hidden));
+  document.addEventListener("pointerdown", (e) => {
+    if (!box.contains(e.target) && !btn.contains(e.target)) show(false);
+  });
+  // Capture phase: the jump input stops its own keydowns from bubbling.
+  document.addEventListener(
+    "keydown",
+    (e) => {
+      if (e.key === "Escape" && !box.hidden) {
+        show(false);
+        btn.focus();
+      }
+    },
+    true,
+  );
 }
 
 function showMessage(text) {
@@ -197,6 +238,7 @@ function loadImage(src) {
 
 async function initGame() {
   setupJump();
+  setupSettings();
 
   let startRound = () => {}; // replaced once the round is staged
 
@@ -245,9 +287,10 @@ async function initGame() {
   const id = currentId();
   const albums = await loadAlbums();
 
-  // The genre in play is simply the current album's, so a shared link
-  // always opens in the right genre and Random stays inside it.
-  const category = categoryOf(albums.get(id));
+  // The genre in play is simply the current album's (unless we're in the
+  // all-genres mix), so a shared link always opens in the right genre and
+  // Random stays inside it.
+  const category = isMix() ? MIX : categoryOf(albums.get(id));
 
   // Random avoids albums already revealed on this device; once every
   // album in the genre has been played, that genre starts over.
@@ -261,16 +304,20 @@ async function initGame() {
       pool = ranks.filter((r) => r !== id);
     }
     if (pool.length === 0) return;
-    navigate("?id=" + pool[Math.floor(Math.random() * pool.length)]);
+    const pick = pool[Math.floor(Math.random() * pool.length)];
+    navigate(albumQuery(pick, cat === MIX));
   }
-  document
-    .getElementById("random")
-    .addEventListener("click", () => playRandom(category));
+  for (const btn of ["random", "play-another"]) {
+    document
+      .getElementById(btn)
+      .addEventListener("click", () => playRandom(category));
+  }
 
   const genreSelect = document.getElementById("genre");
   for (const [key, label] of Object.entries(CATEGORIES)) {
     genreSelect.append(new Option(label, key));
   }
+  genreSelect.append(new Option("All genres", MIX));
   genreSelect.value = category;
   genreSelect.addEventListener("change", () => playRandom(genreSelect.value));
 
@@ -296,9 +343,10 @@ async function initGame() {
     return;
   }
 
-  // Show the current rank in the jump box so the host can read it off
-  // the shared screen (the URL is hidden in fullscreen) and type it
-  // into answer.html on their phone.
+  // Show the current rank so the host can read it off the shared screen
+  // (the URL is hidden in fullscreen) and type it into answer.html on
+  // their phone.
+  document.getElementById("album-id").textContent = "#" + id;
   document.getElementById("jump-input").value = id;
 
   const stages = [
@@ -316,7 +364,6 @@ async function initGame() {
   const nextBtn = document.getElementById("next");
   const revealBtn = document.getElementById("reveal");
   const controlsRow = document.querySelector(".controls");
-  const revealRow = document.querySelector(".reveal-row");
   const frame = document.querySelector(".art-frame");
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -407,7 +454,7 @@ async function initGame() {
     clearInterval(timerId);
     timerId = null;
     timerEl.remove();
-    timerInput.remove();
+    document.getElementById("timer-setting").remove();
     pauseBtn.remove();
   }
 
@@ -426,8 +473,9 @@ async function initGame() {
 
   pauseBtn.addEventListener("click", () => {
     paused = !paused;
-    pauseBtn.textContent = paused ? "▶" : "⏸";
+    pauseBtn.classList.toggle("paused", paused);
     pauseBtn.title = paused ? "Resume auto-advance" : "Pause auto-advance";
+    pauseBtn.setAttribute("aria-label", pauseBtn.title);
     timerEl.classList.toggle("paused", paused);
     if (paused) {
       remainingMs = Math.max(0, deadline - Date.now());
@@ -509,7 +557,7 @@ async function initGame() {
     stageLabel.textContent = "Revealed";
 
     const answerEl = document.getElementById("answer");
-    const leaving = [clues, controlsRow, revealRow];
+    const leaving = [clues, controlsRow];
 
     // Swap guessing UI for the answer, FLIP-animating the art so the
     // relayout glides instead of jumping.
@@ -587,7 +635,7 @@ async function initGame() {
   /* Guess bar with autocomplete over "Artist – Album", limited to the
      genre in play. */
   const options = [...albums.values()]
-    .filter((a) => categoryOf(a) === category)
+    .filter((a) => category === MIX || categoryOf(a) === category)
     .map((a) => `${a.artist} – ${a.album}`)
     .sort((a, b) => a.localeCompare(b));
   const answerKey = normalize(`${album.artist} – ${album.album}`);

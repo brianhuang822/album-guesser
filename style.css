@@ -13,6 +13,7 @@
   --accent: #f5b942;
   --accent-ink: #1a1206;
   --danger: #e5484d;
+  --gutter: clamp(1rem, 2.5vw, 2rem);
   --win: #46c98c;
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body: "Segoe UI", system-ui, -apple-system, sans-serif;
@@ -44,24 +45,23 @@ body.leaving main {
 .site-head {
   width: 100%;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 0.15rem;
-  padding: 1.1rem 1rem 0;
+  gap: 1rem;
+  padding: 0.9rem var(--gutter) 0;
 }
 
 .brand {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.6rem;
   text-decoration: none;
   color: inherit;
 }
 
 .mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 9px;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
   flex-shrink: 0;
   background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 3'><rect x='0' y='0' width='1' height='1' fill='%23f2a33c'/><rect x='1' y='0' width='1' height='1' fill='%23e5484d'/><rect x='2' y='0' width='1' height='1' fill='%237e4bb3'/><rect x='0' y='1' width='1' height='1' fill='%233f88c5'/><rect x='1' y='1' width='1' height='1' fill='%23f5f3ee'/><rect x='2' y='1' width='1' height='1' fill='%232a9d8f'/><rect x='0' y='2' width='1' height='1' fill='%23e76f51'/><rect x='1' y='2' width='1' height='1' fill='%23ffd166'/><rect x='2' y='2' width='1' height='1' fill='%23457b9d'/></svg>");
   background-size: cover;
@@ -70,7 +70,7 @@ body.leaving main {
 .brand-name {
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(1.6rem, 3.4vmin, 2.1rem);
+  font-size: 1.35rem;
   line-height: 1.1;
   letter-spacing: 0.02em;
 }
@@ -78,13 +78,6 @@ body.leaving main {
 .brand-tag {
   color: var(--dim);
   font-size: 0.92rem;
-  text-align: center;
-}
-
-.sep {
-  width: 1px;
-  height: 1.1rem;
-  background: var(--line);
 }
 
 #progress {
@@ -93,26 +86,22 @@ body.leaving main {
 }
 
 #progress .cell {
-  width: 11px;
-  height: 11px;
+  flex: 1;
+  height: 6px;
   border-radius: 3px;
-  background: var(--panel);
-  border: 1px solid var(--line);
+  background: var(--line);
 }
 
 #progress .cell.seen {
   background: var(--accent);
-  border-color: var(--accent);
 }
 
 #progress .cell.won {
   background: var(--win);
-  border-color: var(--win);
 }
 
 #progress .cell.lost {
   background: var(--danger);
-  border-color: var(--danger);
 }
 
 #stage-label {
@@ -192,60 +181,148 @@ input {
   color: var(--text);
 }
 
-/* quiet chrome: the control strip above the art */
-.nav-bar button {
-  background: transparent;
-  color: var(--dim);
-  border-color: var(--line);
-  font-size: 0.92rem;
-  padding: 0.32rem 0.95rem;
-  border-radius: 999px;
+/* ---------- toolbar: genre, random, live, settings ---------- */
+
+.nav-bar {
+  position: relative;
+  z-index: 20;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
 }
 
-.nav-bar button:hover {
+.nav-bar button,
+.nav-bar select,
+.nav-bar input {
+  height: 2.6rem;
+  font-size: 0.95rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background-color: var(--panel);
   color: var(--text);
+}
+
+.nav-bar button {
+  flex-shrink: 0;
+  padding: 0 0.95rem;
+}
+
+.nav-bar button:hover,
+.nav-bar select:hover {
   border-color: var(--dim);
+}
+
+.nav-bar select {
+  flex: 1 1 0;
+  min-width: 0;
+  font-family: inherit;
+  font-weight: 600;
+  padding: 0 2rem 0 0.9rem;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23918f9b' stroke-width='1.6'/></svg>");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  background-size: 0.65rem;
 }
 
 .nav-bar input {
-  width: 4.2rem;
-  font-size: 0.92rem;
-  padding: 0.3rem 0.55rem;
-  border-radius: 999px;
+  width: 5rem;
   text-align: center;
-  background: transparent;
-  color: var(--dim);
+  background-color: var(--bg);
 }
 
-/* Genre picker, dressed as one more pill button. */
-.nav-bar select {
-  font: inherit;
-  font-weight: 600;
-  font-size: 0.92rem;
-  padding: 0.32rem 1.9rem 0.32rem 0.95rem;
-  max-width: 13rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: var(--dim);
-  cursor: pointer;
-  appearance: none;
-  background: transparent
-    url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6'><path d='M1 1l4 4 4-4' fill='none' stroke='%23999' stroke-width='1.6'/></svg>")
-    no-repeat right 0.8rem center / 0.6rem;
+button.icon {
+  display: inline-grid;
+  place-items: center;
+  width: 2.6rem;
+  padding: 0;
 }
 
-.nav-bar select:hover {
-  color: var(--text);
-  border-color: var(--dim);
+button.icon svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
-.nav-bar select option {
-  color: var(--text);
+#settings {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem;
   background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
 }
 
-#timer-secs {
-  width: 3.4rem;
+#settings[hidden] {
+  display: none;
+}
+
+#settings label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--dim);
+  font-size: 0.95rem;
+}
+
+#settings label input {
+  margin-left: auto;
+}
+
+/* ---------- round status: progress, clue, lives, timer ---------- */
+
+.round-bar {
+  flex-shrink: 0;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  height: 2.4rem;
+  margin-top: 0.3rem;
+}
+
+.spacer {
+  flex: 1;
+}
+
+#album-id {
+  color: var(--dim);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+#timer-pause {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-right: -0.5rem;
+  color: var(--dim);
+  background: transparent;
+}
+
+#timer-pause:hover {
+  color: var(--text);
+}
+
+#timer-pause .i-play,
+#timer-pause.paused .i-pause {
+  display: none;
+}
+
+#timer-pause.paused .i-play {
+  display: block;
 }
 
 /* ---------- game layout ---------- */
@@ -253,57 +330,46 @@ input {
 main {
   flex: 1;
   min-height: 0;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   gap: 1.1rem;
-  padding: 1.2rem 1.5rem;
-  width: 100%;
+  padding: 1.2rem var(--gutter);
 }
 
+/* Phones and portrait: one column that fits the screen. The art gives up
+   height first as text clues pile up; past its minimum the page scrolls. */
 body[data-page="game"] {
   height: 100vh;
-  overflow: hidden;
+  height: 100dvh;
 }
 
-body[data-page="game"] .art-frame {
-  flex: 0 1 auto;
-  min-height: 0;
-  width: auto;
-  aspect-ratio: 1 / 1;
+body[data-page="game"] main {
+  justify-content: flex-start;
+  gap: 0.75rem;
+  padding: 0.8rem var(--gutter) max(1rem, env(safe-area-inset-bottom));
 }
 
-/* The panel isn't a box normally — its children lay out as direct
-   flex items of <main>. It only becomes the side rail in live mode. */
 .panel {
   display: contents;
 }
 
-/* The art sits first in the DOM (live mode wants it on the left),
-   but the nav strip still renders above it. */
-body[data-page="game"] .nav-bar {
-  order: -1;
+body[data-page="game"] main > .nav-bar,
+.panel > * {
+  width: 100%;
+  max-width: 40rem;
 }
 
+/* The art sits first in the DOM (wide screens want it on the left), but
+   on phones the toolbar and status render above it. */
 .nav-bar {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.55rem;
-  padding: 0.4rem 0.9rem;
-  background: color-mix(in srgb, var(--panel) 72%, transparent);
-  border: 1px solid var(--line);
-  border-radius: 999px;
+  order: -2;
 }
 
-.reveal-row {
-  flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
+.round-bar {
+  order: -1;
 }
 
 #clues,
@@ -313,19 +379,20 @@ body[data-page="game"] .nav-bar {
 }
 
 .art-frame {
-  width: min(80vmin, 900px);
-  height: min(80vmin, 900px);
+  height: min(100vw - 2 * var(--gutter), 40rem);
+  aspect-ratio: 1 / 1;
+  flex: 0 1 auto;
+  min-height: 11rem;
   background: var(--panel);
   border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 10px 44px rgba(0, 0, 0, 0.65);
+  box-shadow: 0 10px 44px rgba(0, 0, 0, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.art-frame canvas,
-.art-frame img {
+.art-frame canvas {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -343,27 +410,38 @@ body[data-page="game"] .nav-bar {
   font-size: 1.1rem;
 }
 
+/* Streams, year and genre share a row; the name shapes get their own. */
 #clues {
   list-style: none;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.3rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem 1rem;
+}
+
+#clues:empty {
+  display: none;
 }
 
 #clues li {
+  min-width: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+#clues li:nth-child(n + 4) {
+  grid-column: 1 / -1;
   font-family: var(--mono);
-  font-size: clamp(1.2rem, 2.9vmin, 1.8rem);
   letter-spacing: 0.06em;
 }
 
 #clues li .label {
+  display: block;
   font-family: var(--body);
+  font-weight: 400;
+  letter-spacing: 0;
   color: var(--dim);
-  font-size: 0.72em;
-  letter-spacing: 0.06em;
-  margin-right: 0.6em;
-  text-transform: uppercase;
+  font-size: 0.82rem;
 }
 
 /* ---------- reveal ---------- */
@@ -406,13 +484,13 @@ body[data-page="game"] .nav-bar {
 #answer .album-name {
   font-family: var(--display);
   font-weight: 800;
-  font-size: clamp(1.9rem, 5.2vmin, 3.1rem);
+  font-size: clamp(1.6rem, 4.4vmin, 2.6rem);
   line-height: 1.1;
   color: var(--accent);
 }
 
 #answer .artist-name {
-  font-size: clamp(1.25rem, 3.3vmin, 2rem);
+  font-size: clamp(1.15rem, 2.6vmin, 1.6rem);
   margin-top: 0.25rem;
 }
 
@@ -448,37 +526,51 @@ body[data-page="game"] .nav-bar {
 }
 
 .share-row {
-  margin-top: 0.6rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
 }
 
 #share {
-  background: var(--panel);
+  background: transparent;
   color: var(--accent);
   border-color: var(--accent);
-  font-size: 1rem;
-  padding: 0.45rem 1.3rem;
 }
 
-/* ---------- guess bar ---------- */
+/* ---------- guess bar and actions ---------- */
 
 .controls {
-  display: flex;
-  gap: 2rem;
-  align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.6rem;
+}
+
+.controls button,
+.share-row button {
+  min-height: 3rem;
+  border-radius: 10px;
 }
 
 .guess-wrap {
   position: relative;
   display: flex;
-  align-items: center;
   gap: 0.5rem;
 }
 
 .guess-wrap input {
+  flex: 1;
+  min-width: 0;
   font-size: 1.05rem;
-  width: min(24rem, 55vw);
-  padding: 0.55rem 0.9rem;
-  border-radius: 8px;
+  padding: 0 0.9rem;
+  border-radius: 10px;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 0.5rem;
 }
 
 .guess-wrap input:focus {
@@ -545,7 +637,8 @@ body[data-page="game"] .nav-bar {
 
 /* No guessing in live mode: the room shouts, the host reveals. */
 body.live .site-head,
-body.live .guess-wrap {
+body.live .guess-wrap,
+body.live #lives {
   display: none;
 }
 
@@ -564,54 +657,79 @@ body.live.cursor-idle * {
   border-radius: 999px;
 }
 
-@media (min-width: 720px) {
-  /* The cover fills the height of the screen; everything else stacks
-     in a narrow rail beside it. */
-  body.live[data-page="game"] main {
+/* Wide screens: the cover fills the height, everything else stacks in a
+   side panel. Live mode drops the header, so the cover gets that too. */
+@media (min-width: 800px) and (min-aspect-ratio: 1 / 1) {
+  body[data-page="game"] {
+    --head: 3.2rem;
+  }
+
+  body.live[data-page="game"] {
+    --head: 0rem;
+  }
+
+  body[data-page="game"] main:has(.panel) {
     flex-direction: row;
-    gap: 1.8rem;
+    justify-content: center;
+    gap: 2.2rem;
+    padding: 1.2rem var(--gutter);
   }
 
-  body.live[data-page="game"] .art-frame {
-    width: min(calc(100vh - 2.4rem), calc(100vw - 22rem));
+  body[data-page="game"] .art-frame {
     height: auto;
-    aspect-ratio: 1 / 1;
+    width: min(100vh - var(--head) - 2.4rem, 100vw - 22rem - 2.2rem - 2 * var(--gutter));
+    flex-shrink: 0;
   }
 
-  body.live[data-page="game"] .panel {
+  .panel {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    flex: 0 1 19rem;
-    min-width: 13rem;
+    gap: 1.2rem;
+    width: 22rem;
   }
 
-  body.live .nav-bar {
-    border-radius: 14px;
-    padding: 0.5rem 0.7rem;
+  .nav-bar,
+  .round-bar {
+    order: 0;
   }
 
-  body.live .nav-bar .sep {
+  #clues li {
+    font-size: clamp(1.1rem, 2.1vmin, 1.6rem);
+  }
+
+  #answer,
+  #answer .spotify-row,
+  #answer .share-row {
+    text-align: left;
+    justify-content: flex-start;
+  }
+}
+
+/* A phone on its side: same split, tighter. */
+@media (min-aspect-ratio: 1 / 1) and (max-height: 480px) {
+  body[data-page="game"] {
+    --head: 0rem;
+  }
+
+  .site-head {
     display: none;
   }
 
-  body.live .controls {
-    flex-direction: column;
-    gap: 0.8rem;
+  .panel {
+    gap: 0.5rem;
   }
 
-  body.live #clues li {
-    font-size: clamp(1rem, 2.1vmin, 1.35rem);
-    text-align: center;
+  #clues {
+    gap: 0.2rem 0.8rem;
   }
 
-  body.live #answer .album-name {
-    font-size: clamp(1.4rem, 3.4vmin, 2.2rem);
+  #clues li {
+    font-size: 0.95rem;
   }
 
-  body.live #answer .artist-name {
-    font-size: clamp(1.1rem, 2.4vmin, 1.5rem);
+  .controls button,
+  .share-row button {
+    min-height: 2.6rem;
   }
 }
 
@@ -689,11 +807,6 @@ body[data-page="answer"] main {
 @media (max-width: 640px) {
   .brand-tag {
     display: none;
-  }
-
-  .controls {
-    flex-direction: column;
-    gap: 0.8rem;
   }
 }
 

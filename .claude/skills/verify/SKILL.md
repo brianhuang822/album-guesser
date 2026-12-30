@@ -36,7 +36,7 @@ Wait for `#art:not([hidden])` before interacting; the page keeps `body.booting`
 - Guess bar: #guess-input + autocomplete #suggestions; wrong real guess costs a heart.
 - Live mode: #live-toggle or `l` key; persists in localStorage (`albumGuesserLive`), so it
   survives reload and Random navigation. Hides .site-head + .guess-wrap, art fills height,
-  controls in a side rail (≥720px wide viewports).
+  controls in a side panel (landscape viewports ≥800px wide; normal mode uses the same panel).
 
 ## Gotchas
 
