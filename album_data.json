@@ -19,7 +19,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/0d/8b/f20d8bff-a927-ae98-6784-20a1f51cb23e/16UMGIM27642.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Drake_Views_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 2,
@@ -74,7 +74,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/61/f8/e261f8c1-73db-9a7a-c89e-1068f19970e0/16UMGIM67863.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Weeknd_Starboy_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 5,
@@ -128,7 +128,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/30/66/90/306690d4-2a29-402e-e406-6b319ce7731a/886447227169.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Travis_Scott_ASTROWORLD_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 8,
@@ -146,7 +146,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/db/2c/2fdb2c9d-171c-c6dc-57ee-4bae2b4bb11a/07UMGIM12671.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kanye_West_Graduation_2007.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 9,
@@ -182,7 +182,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b4/13/e9/b413e91d-40aa-a1a8-b8e3-2bacc3b3e222/00606949329020.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Eminem_The_Eminem_Show_2002.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 11,
@@ -254,7 +254,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c9/bb/86c9bb30-fe3d-442e-33c1-c106c4d23705/17UMGIM88776.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kendrick_Lamar_DAMN_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 15,
@@ -272,7 +272,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Post_Malone_Hollywood's_Bleeding_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 16,
@@ -309,7 +309,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/f3/f0/01/f3f001e3-a40c-099b-df3e-b292e1e6b854/886446371962.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Future_FUTURE_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 18,
@@ -365,7 +365,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/8c/f5938c49-964c-31d1-4b33-78b634f71fb7/190295978075.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Coldplay_Parachutes_2000.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 21,
@@ -383,7 +383,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/eb/14/b2/eb14b2c0-176d-d239-8c8a-c7b02a33fd5b/18UMGIM30624.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Juice_WRLD_Goodbye_&_Good_Riddance_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 22,
@@ -401,7 +401,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6d/73/b7/6d73b73e-dc59-cb79-8322-39842a57aa93/886447789421.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Chris_Brown_Indigo_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 23,
@@ -419,7 +419,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a1/98/a0/a198a0ae-3fe0-a780-b012-0c20b76bc96d/14UMGIM59293.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Nicki_Minaj_The_Pinkprint_(Bonus_Tracks)_2014.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 24,
@@ -456,7 +456,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/99/b4/7b/99b47bd8-2b22-e1ef-2e60-c5147f27a861/dj.thrvmjqj.jpg/3000x3000bb.jpg",
       "image_file": "album_art/David_Guetta_Nothing_But_the_Beat_2011.jpg",
       "match_score": 0.816,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 26,
@@ -530,7 +530,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fe/a3/f0/fea3f08c-a4e4-5cbb-6795-ca8655cfb29e/196589226808.jpg/3000x3000bb.jpg",
       "image_file": "album_art/XXXTENTACION_LOOK_AT_ME_THE_ALBUM_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 30,
@@ -567,7 +567,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Imagine_Dragons_Evolve_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 32,
@@ -585,7 +585,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4e/44/a3/4e44a3ef-d134-7b3c-c64e-c792c06373e7/23UMGIM34400.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Wayne_I_Am_Music_2023.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 33,
@@ -603,7 +603,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c7/00/3f/c7003f83-3a43-1201-4aec-41be71ba64c5/22UM1IM29131.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/21_Savage_Her_Loss_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 34,
@@ -621,7 +621,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/bd/88/97bd8804-7d3e-e6c8-0532-ff22877b931c/196871766890.jpg/3000x3000bb.jpg",
       "image_file": "album_art/SZA_SOS_Deluxe_LANA_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 35,
@@ -676,7 +676,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/78/e9/9b/78e99b99-84a0-9673-90b4-2b5c23ab4a51/20UMGIM04591.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Baby_My_Turn_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 39,
@@ -712,7 +712,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/45/5a/f8455a71-8307-aa9a-9c95-3d22efe0804f/886446326146.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Khalid_American_Teen_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 41,
@@ -787,7 +787,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/ad/26/96ad26cb-b361-c810-0655-ce66df16b9d2/196872350296.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Calvin_Harris_96_Months_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 45,
@@ -824,7 +824,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f0/31/b2/f031b2b2-bcf0-6102-426f-e0b2c7437415/dj.vrgpwamf.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Linkin_Park_Hybrid_Theory_2000.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 47,
@@ -861,7 +861,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/92/b9/62/92b9624d-e9fb-0e4f-f14b-6f1f96c0a3e0/21UM1IM54414.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/J._Cole_2014_Forest_Hills_Drive_2014.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 49,
@@ -879,7 +879,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/ff/4f/fdff4f0f-3710-4e54-1153-4618b6503c01/075679887979.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Uzi_Vert_Luv_Is_Rage_2_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 50,
@@ -952,7 +952,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/eb/b3/82ebb3c6-2bd4-31fd-0eb9-57667f3590e1/00602455239419_Cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Morgan_Wallen_One_Thing_At_A_Time_2023.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "country"
     },
     {
       "rank": 54,
@@ -970,7 +970,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1f/f3/57/1ff35761-4124-912a-baef-02b236c977df/075679838612.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Young_Thug_So_Much_Fun_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 55,
@@ -1044,7 +1044,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a7/00/d7/a700d715-a493-19a5-3de9-5753d139419f/14DMGIM05597.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Queen_A_Night_at_the_Opera_(Deluxe_Edition)_1975.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 59,
@@ -1098,7 +1098,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/09/72/3b/09723b88-9b18-e466-7ae0-05a17688bb52/22UM1IM35114.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Metro_Boomin_HEROES_&_VILLAINS_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 62,
@@ -1171,7 +1171,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e0/6e/7c/e06e7c84-345e-3617-7108-cda9ca9ccc68/18UMGIM62579.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Gunna_Drip_Harder_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 66,
@@ -1207,7 +1207,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/9c/b5/699cb5d6-115c-ff73-9d26-e57ea4350d72/887828031795.png/3000x3000bb.jpg",
       "image_file": "album_art/Arctic_Monkeys_AM_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 68,
@@ -1263,7 +1263,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/06/05/0c060581-6242-6a2a-a677-20170f2cf8da/886447710180.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Tyler,_The_Creator_IGOR_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 71,
@@ -1299,7 +1299,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/0c/a5/c20ca53d-ae1e-31eb-af1d-faffc0b1b286/354766.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Ty_Dolla_$ign_VULTURES_1_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 73,
@@ -1317,7 +1317,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/df/db/61/dfdb615d-47f8-06e9-9533-b96daccc029f/18UMGIM31076.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Beatles_Abbey_Road_(Remastered)_1969.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 74,
@@ -1372,7 +1372,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/1e/05/ba1e058e-5637-e53c-563c-f5b9a1a6c344/20UM1IM18331.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Playboi_Carti_Whole_Lotta_Red_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 77,
@@ -1409,7 +1409,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/a7/27/a0a72767-e434-6053-42a0-b506b0cc027f/075679786197.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Wiz_Khalifa_Rolling_Papers_(Deluxe_10_Year_Anniversary_Edition)_2011.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 79,
@@ -1464,7 +1464,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Frank_Ocean_Blonde_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 83,
@@ -1482,7 +1482,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/d0/32/b1d03292-7f4e-2304-df0f-1a690d44c6cc/11UMGIM20800.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/JAŸ-Z_Watch_the_Throne_(Deluxe)_2011.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 84,
@@ -1500,7 +1500,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/18/89/941889ea-7ccc-d052-72ad-bc050ad8cd25/886444594820.jpg/3000x3000bb.jpg",
       "image_file": "album_art/A$AP_Rocky_AT.LONG.LAST.A$AP_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 85,
@@ -1537,7 +1537,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9d/56/6f/9d566f55-5253-bed6-5c31-df952dae649d/886446379289.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Chainsmokers_Memories...Do_Not_Open_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 87,
@@ -1550,7 +1550,7 @@
       "track_count": 10,
       "genre": "Electronic",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "64KEffDW9EtZ1y2vBYgq8T",
       "spotify_album_id": "4DSpTnzjYbtshs2TMnCFhW",
       "itunes_collection_id": 6802264072,
@@ -1575,7 +1575,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/f7/6c/6af76c1c-4d8e-c761-8856-34d273b4703b/075679873682.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Cardi_B_Invasion_of_Privacy_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 89,
@@ -1594,7 +1594,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8e/e2/89/8ee28904-0821-610d-5011-a61845f62756/075679926951.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Twenty_One_Pilots_Blurryface_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 91,
@@ -1632,7 +1632,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/04/8e/ff/048effa0-da05-a993-f2e0-172cd0613377/093624931942.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Red_Hot_Chili_Peppers_Californication_(Deluxe_Edition)_1999.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 93,
@@ -1670,7 +1670,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/08/0d/f3/080df3a3-750c-a733-c384-51e5c04e1796/195497822546.jpg/3000x3000bb.jpg",
       "image_file": "album_art/$uicideboy$_Stop_Staring_at_the_Shadows_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 95,
@@ -1708,7 +1708,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/65/6c/de656c04-da50-4be1-1d3d-b0bb32667f52/20UMGIM76790.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Avicii_True_(Bonus_Edition)_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 97,
@@ -1727,7 +1727,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/67/20/9e67201b-98b7-896b-65f0-5e235d3be5c5/196872698664.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Diplo_LABRINTH,_SIA,_DIPLO_PRESENT..._LSD_(REMIXES)_[feat._Sia,_Diplo_&_Labrinth]_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 98,
@@ -1746,7 +1746,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/5b/7e/8b5b7e96-a8c6-53b5-a652-97cb1a47bc17/617513821833_cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Snoop_Dogg_Doggystyle_(30th_Anniversary_Edition)_1993.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 99,
@@ -1784,7 +1784,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/a6/c9/51a6c989-f81d-42b3-c94c-e889a7c07885/06UMGIM15592.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/50_Cent_Get_Rich_or_Die_Tryin'_(Bonus_Track_Version)_2003.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 101,
@@ -1822,7 +1822,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/9b/06/bd9b06e4-d9e3-a471-a3e6-663b42e950cf/20UMGIM66717.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/DaBaby_BLAME_IT_ON_BABY_(DELUXE)_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 103,
@@ -1841,7 +1841,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e3/38/b5/e338b529-da3f-b4b9-b8f9-1fae428e7a23/093624905899.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Mac_Miller_Swimming_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 104,
@@ -1860,7 +1860,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/ea/af/7eeaaf89-01d2-5e93-a633-cf6d2c882ed9/075679834003.jpg/3000x3000bb.jpg",
       "image_file": "album_art/YoungBoy_Never_Broke_Again_AI_YoungBoy_2_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 105,
@@ -1879,7 +1879,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a5/c2/a5/a5c2a541-9f56-7c98-eb01-3c3198267851/075679823908.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Don_Toliver_Heaven_Or_Hell_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 106,
@@ -1898,7 +1898,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b5/69/ad/b569ad82-3ac0-54a8-bafc-baf349491541/0617465690853.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kygo_Cloud_Nine_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 107,
@@ -1917,7 +1917,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/36/7f/ce367f3d-2a4f-46ee-1434-e3fbb52f1fc8/093624849797.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Zach_Bryan_Zach_Bryan_2023.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "country"
     },
     {
       "rank": 108,
@@ -1936,7 +1936,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2f/8c/90/2f8c903f-6e84-b820-3ab6-d9ec0044267a/196871038430.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Neighbourhood_I_Love_You._(10th_Anniversary_Edition)_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 109,
@@ -1955,7 +1955,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/07/93/02/079302b1-4e32-0be0-6277-a27a4d8b1dff/17UM1IM64712.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Quavo_Huncho_Jack,_Jack_Huncho_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 110,
@@ -2012,7 +2012,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Elton_John_Goodbye_Yellow_Brick_Road_(40th_Anniversary_Celebration_Super_Deluxe_Edition)_[2_1973.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 113,
@@ -2031,7 +2031,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f4/4b/59/f44b59a2-62c7-e9c7-df8b-4b8e7d772b41/886447048443.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Luke_Combs_This_One’s_for_You_Too_(Deluxe_Edition)_2017.jpg",
       "match_score": 0.977,
-      "category": "pop"
+      "category": "country"
     },
     {
       "rank": 114,
@@ -2050,7 +2050,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7e/67/21/7e6721d2-4ded-8ad6-420c-af5048be151f/842812108907.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Trippie_Redd_LIFE'S_A_TRIP_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 115,
@@ -2107,7 +2107,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/81/70/7e/81707e06-8975-dad7-a506-6dc1c9ebfff1/886447383155.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Peep_Come_Over_When_You're_Sober,_Pt._2_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 118,
@@ -2126,7 +2126,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1d/7d/88/1d7d88ea-3bfd-9f20-2c86-630a32aac634/dj.mapicmzf.png/3000x3000bb.jpg",
       "image_file": "album_art/Metallica_Ride_the_Lightning_(Deluxe_Edition)_1984.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 119,
@@ -2164,7 +2164,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/24/26/4d242649-1b36-b09c-6b88-9eebe76f6628/196871942218.jpg/3000x3000bb.jpg",
       "image_file": "album_art/USHER_Confessions_(20th_Anniversary_Edition)_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 121,
@@ -2221,7 +2221,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/90/39/9f/90399f31-7ea9-4058-ee17-cad94655b133/075679680426.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Tiësto_DRIVE_2023.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 124,
@@ -2259,7 +2259,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/62/90/4e629054-1332-bb68-962d-9fe02b490e01/888915980071_cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Tyga_Legendary_(Deluxe_Edition)_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 126,
@@ -2297,7 +2297,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/95/e7/2995e786-5fe1-14b4-3206-eec4a0b73a8a/603497810581.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kodak_Black_Project_Baby_2_All_Grown_Up_(Expanded_Deluxe_Edition)_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 128,
@@ -2392,7 +2392,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/86/b1/92/86b192cf-ceb6-6e51-9361-dc4a35e95d22/196589921154.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Daft_Punk_Random_Access_Memories_(10th_Anniversary_Edition)_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 133,
@@ -2449,7 +2449,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1a/8e/f6/1a8ef635-e359-c8d6-bee3-7a720c56e52a/21UMGIM80636.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Akon_Konvicted_(Complete_Edition)_2006.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 136,
@@ -2468,7 +2468,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1e/14/58/1e145814-281a-58e0-3ab1-145f5d1af421/886443673441.jpg/3000x3000bb.jpg",
       "image_file": "album_art/ACDC_Back_In_Black_1980.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 137,
@@ -2525,7 +2525,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/37/53/7b375382-ce23-cfa4-03d4-1db4b0f89d72/886447442562.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Alan_Walker_Different_World_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 140,
@@ -2544,7 +2544,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/36/d2/67/36d26767-10a1-f99c-7d77-60a645f57542/075679857262.jpg/3000x3000bb.jpg",
       "image_file": "album_art/A_Boogie_Wit_da_Hoodie_Hoodie_SZN_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 141,
@@ -2563,7 +2563,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/99/33/0e9933fa-9865-95a8-399e-bdddf321aac5/886445578782.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Hozier_Hozier_(Special_Edition)_2014.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 142,
@@ -2601,7 +2601,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2a/eb/dc/2aebdc18-c2c0-0fdd-fb85-07538a925700/603497925766.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Fleetwood_Mac_Rumours_(Super_Deluxe_Edition)_1977.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 144,
@@ -2620,7 +2620,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4c/6c/4d/4c6c4d66-10ad-43b5-41bc-8d7c5d1d02a5/15UMGIM05599.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Big_Sean_Dark_Sky_Paradise_(Deluxe)_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 145,
@@ -2639,7 +2639,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9c/f5/04/9cf50453-c311-5324-ffe3-805a811efd73/dj.besjjjpd.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Radiohead_OK_Computer_OKNOTOK_1997_2017_1997.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 146,
@@ -2658,7 +2658,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3c/6f/37/3c6f378c-c580-ca27-5308-c6ce47bb953a/075679953728.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Flo_Rida_Wild_Ones_(Deluxe)_2012.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 147,
@@ -2696,7 +2696,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/70/12/907012c1-87cc-8bed-c69d-d2eac294a03b/00602435015613_Cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Pop_Smoke_Shoot_For_The_Stars_Aim_For_The_Moon_(Deluxe)_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 149,
@@ -2715,7 +2715,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/5c/53/5d/5c535d31-9c80-c752-3ea3-887615eb7d51/21UM1IM09416.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Nirvana_Nevermind_(30th_Anniversary_Super_Deluxe)_1991.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 150,
@@ -2772,7 +2772,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/51/42/4c/51424cbb-568e-4088-d30c-49b7e38dc245/24.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Tory_Lanez_Alone_at_Prom_(Deluxe)_2023.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 153,
@@ -2810,7 +2810,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/38/6d/64/386d64d2-c311-4ea5-0841-99658f6f7253/16UMGIM39232.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/DJ_Snake_Encore_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 155,
@@ -2829,7 +2829,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/cd/1a/b6cd1a5b-83af-a1e2-0ad7-ea530fcf2522/859722261219.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Daniel_Caesar_Freudian_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 156,
@@ -2848,7 +2848,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6b/76/40/6b7640ce-3a3d-38de-d693-1caa5bbdcb3f/00602567518389.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Swae_Lee_SR3MM_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 157,
@@ -2924,7 +2924,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d2/a6/c6/d2a6c6b5-ff40-52ad-5dac-67dad5d9ddd0/17UM1IM64707.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Migos_Culture_II_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 163,
@@ -2981,7 +2981,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/89/c8/a689c864-9a82-0c8f-e37a-21ead3a29ac6/886448463481.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Polo_G_THE_GOAT_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 166,
@@ -3000,7 +3000,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/2e/d6/872ed62f-e723-e6c3-0836-ec13099b393a/093624838494.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Green_Day_American_Idiot_(20th_Anniversary_Deluxe_Edition)_2004.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 167,
@@ -3019,7 +3019,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/d6/b9/53d6b9fb-8353-228d-d846-f13171d94a2d/196589267719.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Durk_7220_(Deluxe)_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 168,
@@ -3038,7 +3038,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/92/cc/83/92cc83f1-dd3b-b47c-8b71-605fa878b2ac/886448976905.jpg/3000x3000bb.jpg",
       "image_file": "album_art/G-Eazy_When_It's_Dark_Out_(Deluxe_Edition)_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 169,
@@ -3057,7 +3057,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/06/28/410628df-cab2-2779-f8c8-ef2974ee2dce/09UMGIM33419.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kid_Cudi_Man_On_the_Moon_The_End_of_Day_(Expanded_Version)_2009.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 170,
@@ -3114,7 +3114,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/49/21/30/4921309f-161b-d401-0488-2dc039bcc4b5/22UMGIM46736.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Bob_Marley_&_The_Wailers_Exodus_(Deluxe_Edition)_1977.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "world"
     },
     {
       "rank": 173,
@@ -3133,7 +3133,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/ae/1a/9aae1ab9-3509-e50e-a3f6-b026cffa3177/075679857217.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Gucci_Mane_Evil_Genius_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 174,
@@ -3190,7 +3190,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/5a/9f/045a9fa1-0d6d-a0a9-8b61-fee08c893f3d/26UMGIM23029.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Ne-Yo_That_Sexy_Love_20_Years_of_Love_Songs_2026.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 177,
@@ -3228,7 +3228,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/24/25/f6/2425f66c-acda-ef4f-5682-ad543e088507/886446838526.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Offset_Without_Warning_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 179,
@@ -3266,7 +3266,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/5f/87/ea5f87ea-4bc3-0e01-456c-37401a4268f2/14UMGIM60337.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Fall_Out_Boy_American_Beauty_American_Psycho_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 181,
@@ -3285,7 +3285,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/42/74/b8427409-1c8f-5c8a-dee2-82a4ed7b6954/190296940323.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Joji_BALLADS_1_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 182,
@@ -3304,7 +3304,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/96/4c/5b/964c5b90-4ebb-92be-16c5-3a8ce8b2f3bb/27495.jpg/3000x3000bb.jpg",
       "image_file": "album_art/PARTYNEXTDOOR_PARTYNEXTDOOR_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 183,
@@ -3342,7 +3342,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/63/c6/66/63c6665b-a553-98f7-f380-4e772a405442/075679917317.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Panic!_At_The_Disco_Death_of_a_Bachelor_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 185,
@@ -3361,7 +3361,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/2e/b4/a82eb490-f30a-a321-461a-0383c88fec95/15UMGIM23316.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Tame_Impala_Currents_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 186,
@@ -3456,7 +3456,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/2Pac_All_Eyez_On_Me_1996.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 191,
@@ -3494,7 +3494,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1c/0f/81/1c0f818a-e458-dd84-6f1b-ccbdf5fe14d6/825646291045.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Gorillaz_Demon_Days_2005.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 193,
@@ -3532,7 +3532,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/17/5c/42175c36-ec52-f6f8-2b23-4bfbed4ae8ed/17UM1IM02190.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/2_Chainz_Pretty_Girls_Like_Trap_Music_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 195,
@@ -3608,7 +3608,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6e/96/04/6e9604a8-3270-f86e-0c47-0127141545c3/17UM1IM17084.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/NF_Perception_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 199,
@@ -3627,7 +3627,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/6d/cb/8f6dcb7d-e1a0-ba80-aa36-c0d7a1f2936e/886448736653.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Bryson_Tiller_T_R_A_P_S_O_U_L_(Deluxe)_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 200,
@@ -3646,7 +3646,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9c/e1/28/9ce128ee-fc1a-94f7-34fd-e0538a848964/075679829085.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Roddy_Ricch_Please_Excuse_Me_For_Being_Antisocial_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 201,
@@ -3665,7 +3665,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2b/f6/b1/2bf6b19e-2995-f2ce-e01a-ed098e6d4719/18UMGIM24877.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Guns_N'_Roses_Appetite_For_Destruction_(Super_Deluxe)_1987.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 202,
@@ -3722,7 +3722,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/fb/93/effb9391-725f-97fe-7030-adc542cfba17/810043683203.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Megan_Thee_Stallion_Good_News_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 205,
@@ -3760,7 +3760,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/23/e5/8b/23e58bc2-e1b3-e83d-d0b2-b0685a88fbd9/dj.cnxxokoa.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Brent_Faiyaz_WASTELAND_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 207,
@@ -3779,7 +3779,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/f0/ad/baf0ada8-e7b7-3067-1efe-2edb3c2f4b15/8720623452001.png/3000x3000bb.jpg",
       "image_file": "album_art/Martin_Garrix_Sentio_2022.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 208,
@@ -3817,7 +3817,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/45/d1/c9/45d1c98b-8753-4e02-ba23-80e0d9bd43cc/24UMGIM07395.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Noah_Kahan_Stick_Season_(Forever)_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 210,
@@ -3836,7 +3836,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/b7/d0/04b7d071-db11-7a45-6bde-308658212f6e/25UM1IM68814.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/mgk_Tickets_To_My_Downfall_(All_Access)_2025.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 211,
@@ -3855,7 +3855,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3e/17/ec/3e17ec6d-f980-c64f-19e0-a6fd8bbf0c10/886445635850.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Pink_Floyd_The_Wall_1979.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 212,
@@ -3874,7 +3874,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fd/63/ed/fd63ed6c-178c-7fa9-4844-29a7326bf655/06UMGIM01277.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Dr._Dre_2001_1999.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 213,
@@ -3931,7 +3931,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/3c/d7/f13cd7ab-7319-028a-8807-5991d0b308d4/0044003187658_Cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Childish_Gambino_Awaken,_My_Love!_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 216,
@@ -3950,7 +3950,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/5e/0f/b35e0fbe-2370-fc48-0f0c-977525e93bf2/720841214601_Cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Cigarettes_After_Sex_Cigarettes_After_Sex_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 217,
@@ -3969,7 +3969,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3a/9b/bd/3a9bbdba-5829-91c8-1349-cc04cdaf3423/653738030629_Cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Major_Lazer_Peace_Is_The_Mission_(Extended)_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 218,
@@ -3988,7 +3988,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/a0/f4/7aa0f487-f983-390e-73ef-005115eea1e0/dj.oqpplyfm.jpg/3000x3000bb.jpg",
       "image_file": "album_art/John_Mayer_Continuum_2006.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 219,
@@ -4007,7 +4007,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/bf/86/ba/mzi.rpgkclds.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Miguel_All_I_Want_Is_You_2010.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 220,
@@ -4026,7 +4026,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/cf/dc/9fcfdc19-7a61-3836-defb-35d817529b25/886449511440.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Nas_X_MONTERO_2021.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 221,
@@ -4045,7 +4045,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bf/6d/0c/bf6d0c36-2643-233b-b2b5-9ea2288bba1d/17UMGIM87026.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Logic_Everybody_(Deluxe_Edition)_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 222,
@@ -4083,7 +4083,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/82/51/52/825152b4-9423-b23b-c036-cc67ead732d4/888888046775.jpg/3000x3000bb.jpg",
       "image_file": "album_art/System_Of_A_Down_Toxicity_2001.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 224,
@@ -4159,7 +4159,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/08/fd/58/08fd5825-d516-507a-5f04-656bb6689ab9/20UM1IM00666.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Yachty_Lil_Boat_3.5_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 228,
@@ -4254,7 +4254,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d9/c6/19/d9c619a1-af1e-462c-e42e-35cb5a3f2160/075679798091.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Jack_Harlow_Thats_What_They_All_Say_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 233,
@@ -4387,7 +4387,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/64/f2/db64f281-7108-0ff5-97c9-60413f3ed1fa/798577099625.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Macklemore_GEMINI_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 240,
@@ -4406,7 +4406,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/2a/a5/d52aa579-123d-81eb-f094-62ea82ef744a/13ABKIM00039.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Rolling_Stones_Aftermath_(UK)_1966.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 241,
@@ -4444,7 +4444,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/ff/0f/cf/ff0fcfac-848b-70b8-0da2-b16c133d18da/dj.yqavvtmw.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Robin_Schulz_Sugar_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 243,
@@ -4539,7 +4539,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/a3/2d/7da32df5-bec0-99fa-1431-5df4d6fd930a/196871575188.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Alicia_Keys_The_Diary_Of_Alicia_Keys_20_2003.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 249,
@@ -4615,7 +4615,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/22/71/b9/2271b906-85b3-06ee-e611-489b91df0b73/886444160742.jpg/3000x3000bb.jpg",
       "image_file": "album_art/John_Legend_Love_in_the_Future_(Expanded_Edition)_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 253,
@@ -4672,7 +4672,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0d/3f/b5/0d3fb523-1b70-b4b1-6bf7-ee94a89ab805/859717324721_cover.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Chance_the_Rapper_Coloring_Book_2016.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 256,
@@ -4691,7 +4691,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dd/6d/6a/dd6d6ae8-b6b7-f809-08b3-7f80ffda3b05/19UMGIM78833.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Tecca_We_Love_You_Tecca_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 258,
@@ -4729,7 +4729,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2c/35/83/2c3583bb-609d-246f-ff42-acbc726b64d3/886446570396.jpg/3000x3000bb.jpg",
       "image_file": "album_art/French_Montana_Jungle_Rules_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 260,
@@ -4748,7 +4748,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/4b/60/e24b6016-8278-bb18-cf5d-d44bf68371da/00602547223838.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Chris_Stapleton_Traveller_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "country"
     },
     {
       "rank": 261,
@@ -4767,7 +4767,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f7/1f/79/f71f79e3-9ac1-f6b0-a981-375cd3f65d5c/886447993224.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Lil_Tjay_True_2_Myself_2019.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 262,
@@ -4805,7 +4805,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/9d/64/c59d64a8-33db-ff1e-0105-8a806e0256b5/10UMGIM17552.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Rick_Ross_Teflon_Don_2010.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 264,
@@ -4824,7 +4824,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4e/18/b2/4e18b2ba-476d-d157-ab7e-9eed7a578e57/886445944754.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Elvis_Presley_From_Elvis_In_Memphis_1969.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 265,
@@ -4862,7 +4862,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/c9/85/2ec98519-c171-def7-3c64-158292ba470e/13UAAIM75149.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Zedd_Clarity_(Deluxe_Edition)_2013.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 267,
@@ -4900,7 +4900,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/97/17/049717b9-67ea-126b-7b3b-eaaa7f048dd8/dj.gczfwqsh.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Paramore_Brand_New_Eyes_(Deluxe_Version)_2009.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 269,
@@ -4938,7 +4938,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b3/ea/21/b3ea217e-d5d0-4db7-5942-15cdff5ad68d/075679927354.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Skrillex_Skrillex_and_Diplo_present_Jack_Ü_2015.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 271,
@@ -4957,7 +4957,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/1b/da/291bda3c-1743-c65c-41a6-f22a88936136/14CMGIM00939.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Creedence_Clearwater_Revival_Willy_and_the_Poor_Boys_1969.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 272,
@@ -4976,7 +4976,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/54/a7/a854a76b-c3b2-7294-d3ae-486fde31783b/886449120574.jpg/3000x3000bb.jpg",
       "image_file": "album_art/T-Pain_Epiphany_(Expanded_Edition)_2007.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 273,
@@ -5014,7 +5014,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/5d/32/035d32e9-6fdb-8f08-daf0-c2f208128d06/886446550695.jpg/3000x3000bb.jpg",
       "image_file": "album_art/DJ_Khaled_Grateful_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 275,
@@ -5033,7 +5033,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/52/bf/2a/52bf2ad2-877b-de71-9078-a103230956c4/886449403936.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Wizkid_Made_In_Lagos_Deluxe_Edition_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "world"
     },
     {
       "rank": 276,
@@ -5052,7 +5052,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/43/3b/a9/433ba92d-79ed-6ddc-3436-0ba06a8c9fab/016861752309.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Slipknot_Vol._3_The_Subliminal_Verses_2004.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 277,
@@ -5090,7 +5090,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/2e/cb/342ecb17-ef19-816a-4ce5-e60b9ceec161/5051961073164.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Oasis_(What's_The_Story)_Morning_Glory_[Deluxe_Remastered_Edition]_1995.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 279,
@@ -5147,7 +5147,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/17/c7/1317c7a5-781b-bc77-7c01-f69c5071fdba/603497843480.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Notorious_B.I.G_Music_Inspired_By_Biggie_I_Got_A_Story_To_Tell_2021.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "hiphop"
     },
     {
       "rank": 283,
@@ -5166,7 +5166,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/bc/5e/04bc5edd-006a-a5d9-0f63-effb5956e44b/656605145068.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Mitski_Be_the_Cowboy_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "indie"
     },
     {
       "rank": 284,
@@ -5242,7 +5242,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/67/20/9e67201b-98b7-896b-65f0-5e235d3be5c5/196872698664.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Labrinth_LABRINTH,_SIA,_DIPLO_PRESENT..._LSD_(REMIXES)_[feat._Sia,_Diplo_&_Labrinth]_2024.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 289,
@@ -5261,7 +5261,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/a8/1e/5fa81eae-6514-1d56-b352-8e3b243c65ec/24UMGIM99102.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Bon_Jovi_Slippery_When_Wet_(Deluxe_Edition)_1986.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 290,
@@ -5280,7 +5280,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/1a/5a/071a5aee-6e42-060c-35b9-6a6e45b9ea59/06UMGIM10441.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/The_Killers_Hot_Fuss_2004.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 291,
@@ -5318,7 +5318,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/be/19/57be194f-7b85-86ed-f59b-afc86806b6e5/16UMGIM35664.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/blink-182_Blink-182_(Bonus_Track_Version)_2003.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 293,
@@ -5337,7 +5337,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/97/46/23/97462320-3dc5-f1ce-1436-725e4ddf9862/075679908612.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Kehlani_SweetSexySavage_(Deluxe)_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 294,
@@ -5356,7 +5356,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/73/9b/33739be4-4131-5ebe-a84d-f8673bbeda8f/17UM1IM29248.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Jhené_Aiko_Trip_2017.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 295,
@@ -5375,7 +5375,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3b/26/be/3b26bed0-2f02-0a84-b899-04d82fa27cbc/190295552596.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Clean_Bandit_What_Is_Love_(Deluxe)_2018.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "dance"
     },
     {
       "rank": 296,
@@ -5394,7 +5394,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5f/fa/56/5ffa56c2-ea1f-7a17-6bad-192ff9b6476d/825646124206.jpg/3000x3000bb.jpg",
       "image_file": "album_art/David_Bowie_The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars_(2012_Remaster)_1972.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 297,
@@ -5413,7 +5413,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/9c/28/e29c2850-e948-fe2a-80d2-5c52d58854e5/20UM1IM03125.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Summer_Walker_Over_It_(Complete_Set_Video_Version)_2020.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rnb"
     },
     {
       "rank": 298,
@@ -5432,7 +5432,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/ba/3e/1aba3e49-70e9-7443-4c00-32364a9205b7/17UMGIM81723.rgb.jpg/3000x3000bb.jpg",
       "image_file": "album_art/U2_The_Joshua_Tree_(30th_Anniversary_Super_Deluxe_Edition)_1987.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 299,
@@ -5470,7 +5470,7 @@
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/f5/86/68f586ca-a375-9965-a864-9e227e77ef5b/884977570328.jpg/3000x3000bb.jpg",
       "image_file": "album_art/Foo_Fighters_The_Colour_And_The_Shape_1997.jpg",
       "match_score": 2.0,
-      "category": "pop"
+      "category": "rock"
     },
     {
       "rank": 301,
@@ -7402,7 +7402,7 @@
       "track_count": 15,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "1U1el3k54VvEUzo3ybLPlM",
       "spotify_album_id": "4EPQtdq6vvwxuYeQTrwDVY",
       "itunes_collection_id": 1358285249,
@@ -7421,7 +7421,7 @@
       "track_count": 22,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "3qiHUAX7zY4Qnjx8TNUzVx",
       "spotify_album_id": "3ZKEPJwhLcpUfYPMIsC4PF",
       "itunes_collection_id": 1675399408,
@@ -7478,7 +7478,7 @@
       "track_count": 10,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "57vWImR43h4CaDao012Ofp",
       "spotify_album_id": "3Ks0eeH0GWpY4AU20D5HPD",
       "itunes_collection_id": 1631909576,
@@ -7497,7 +7497,7 @@
       "track_count": 19,
       "genre": "Afro-fusion",
       "artist_genre": "Afro-fusion",
-      "category": "pop",
+      "category": "world",
       "spotify_artist_id": "3wcj11K77LjEY1PkEazffa",
       "spotify_album_id": "1xaHgMftad2egI7Q4DX7Bc",
       "itunes_collection_id": 1623677591,
@@ -7535,7 +7535,7 @@
       "track_count": 39,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3mIj9lX2MWuHmhNCA7LSCW",
       "spotify_album_id": "19ewbVMoVanyJ2PFA3AkkG",
       "itunes_collection_id": 1440862196,
@@ -7554,7 +7554,7 @@
       "track_count": 25,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "7FBcuc1gsnv6Y1nwFtNRCb",
       "spotify_album_id": "29mlJg2PpuihKDNYZalIxw",
       "itunes_collection_id": 1137790165,
@@ -7611,7 +7611,7 @@
       "track_count": 27,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "6deZN1bslXzeGvOLaLMOIF",
       "spotify_album_id": "3MNvfg19MJsXCQ0I3WVdkm",
       "itunes_collection_id": 1524782379,
@@ -7630,7 +7630,7 @@
       "track_count": 13,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3Sz7ZnJQBIHsXLUSo0OQtM",
       "spotify_album_id": "4NNq2vwTapv4fSJcrZbPH7",
       "itunes_collection_id": 6789830961,
@@ -7668,7 +7668,7 @@
       "track_count": 11,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "1Ffb6ejR6Fe5IamqA5oRUF",
       "spotify_album_id": "7FqHuAvmREiIwVXVpZ9ooP",
       "itunes_collection_id": 1021582747,
@@ -7687,7 +7687,7 @@
       "track_count": 17,
       "genre": "Hip-Hop",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5Y5TRrQiqgUO4S36tzjIRZ",
       "spotify_album_id": "5sIENLYGYSEQzPhpURh5Jt",
       "itunes_collection_id": 1440748593,
@@ -7706,7 +7706,7 @@
       "track_count": 17,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5H4yInM5zmHqpKIoMNAx4r",
       "spotify_album_id": "1pnm9zBlblhTRlE46ItLzU",
       "itunes_collection_id": 1783404289,
@@ -7744,7 +7744,7 @@
       "track_count": 17,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5IcR3N7QB1j6KBL8eImZ8m",
       "spotify_album_id": "7Et3bSTLLqdABO1qCxUplS",
       "itunes_collection_id": 1440863327,
@@ -7763,7 +7763,7 @@
       "track_count": 16,
       "genre": "Hard Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "36QJpDe2go2KgaRleHCDTp",
       "spotify_album_id": "44Ig8dzqOkvkGDzaUof9lK",
       "itunes_collection_id": 902620286,
@@ -7820,7 +7820,7 @@
       "track_count": 19,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "20sxb77xiYeusSH8cVdatc",
       "spotify_album_id": "6UYZEYjpN1DYRW0kqFy9ZE",
       "itunes_collection_id": 1445099321,
@@ -7839,7 +7839,7 @@
       "track_count": 14,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "7cYEt1pqMgXJdq00hAwVpT",
       "spotify_album_id": "7C8uqokvE67UOlu1TiEYMd",
       "itunes_collection_id": 1290755604,
@@ -7877,7 +7877,7 @@
       "track_count": 30,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "3b8QkneNDz4JHKKKlLgYZg",
       "spotify_album_id": "3kJpjouBcYoJt4MzDPn1zt",
       "itunes_collection_id": 1452858253,
@@ -7896,7 +7896,7 @@
       "track_count": 15,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "16oZKvXb6WkQlVAjwo2Wbg",
       "spotify_album_id": "5zNix9gUd19bqEouVqV2tD",
       "itunes_collection_id": 1754024625,
@@ -7915,7 +7915,7 @@
       "track_count": 21,
       "genre": "Singer/Songwriter",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "16oZKvXb6WkQlVAjwo2Wbg",
       "spotify_album_id": "6PPLBip6lQEHgVbTjqMI5k",
       "itunes_collection_id": 674383807,
@@ -7934,7 +7934,7 @@
       "track_count": 10,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "6Ghvu1VvMGScGpOUJBAHNH",
       "spotify_album_id": "7o4UsmV37Sg5It2Eb7vHzu",
       "itunes_collection_id": 1099843198,
@@ -7953,7 +7953,7 @@
       "track_count": 22,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "6zFYqv1mOsgBRQbae3JJ9e",
       "spotify_album_id": "1Mhn9VosyjtWn4dMPFlna6",
       "itunes_collection_id": 671200650,
@@ -7972,7 +7972,7 @@
       "track_count": 25,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "1moxjboGR7GNWYIMWsRjgG",
       "spotify_album_id": "2FgknX5e7fJlriQtxvpLhZ",
       "itunes_collection_id": 1440792184,
@@ -7991,7 +7991,7 @@
       "track_count": 13,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "4fxd5Ee7UefO4CUXgwJ7IP",
       "spotify_album_id": "1otOJAtgvO5VCBL4Gykrrd",
       "itunes_collection_id": 1556122764,
@@ -8010,7 +8010,7 @@
       "track_count": 10,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "3jK9MiCrA42lLAdMGUZpwa",
       "spotify_album_id": "1YgekJJTEueWDaMr7BYqPk",
       "itunes_collection_id": 1611637679,
@@ -8029,7 +8029,7 @@
       "track_count": 10,
       "genre": "Pop",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "0Y6dVaC9DZtPNH4591M42W",
       "spotify_album_id": "4oL7pMxnb04uuRI7ReXmuh",
       "itunes_collection_id": 1623924742,
@@ -8048,7 +8048,7 @@
       "track_count": 12,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "12Chz98pHFMPJEknJQMWvI",
       "spotify_album_id": "0lw68yx3MhKflWFqCsGkIs",
       "itunes_collection_id": 992221994,
@@ -8086,7 +8086,7 @@
       "track_count": 25,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "7EQ0qTo7fWT7DPxmxtSYEc",
       "spotify_album_id": "0mmbozH1bdOiW7m7kAgy7L",
       "itunes_collection_id": 1440873364,
@@ -8105,7 +8105,7 @@
       "track_count": 15,
       "genre": "Dance",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "1HBjj22wzbscIZ9sEb5dyf",
       "spotify_album_id": "2xZSrcBmvMw9Y8hac6xU7L",
       "itunes_collection_id": 1437811936,
@@ -8124,7 +8124,7 @@
       "track_count": 22,
       "genre": "Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4OBJLual30L7gRl5UkeRcT",
       "spotify_album_id": "5PfepkNWgRR2DI02Y8AawC",
       "itunes_collection_id": 1260880949,
@@ -8143,7 +8143,7 @@
       "track_count": 12,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3eqjTLE0HfPfh78zjh6TqT",
       "spotify_album_id": "0PMasrHdpaoIRuHuhHp72O",
       "itunes_collection_id": 203708420,
@@ -8162,7 +8162,7 @@
       "track_count": 8,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3eqjTLE0HfPfh78zjh6TqT",
       "spotify_album_id": "43YIoHKSrEw2GJsWmhZIpu",
       "itunes_collection_id": 310730204,
@@ -8181,7 +8181,7 @@
       "track_count": 11,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3l0CmX0FuQjFxr8SK7Vqag",
       "spotify_album_id": "0TIiUHKaFu347OToFlHjW2",
       "itunes_collection_id": 1893175128,
@@ -8200,7 +8200,7 @@
       "track_count": 11,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "2qk9voo8llSGYcZ6xrBzKx",
       "spotify_album_id": "3DxR2xJJfAGJlbArx7wAgm",
       "itunes_collection_id": 290302885,
@@ -8257,7 +8257,7 @@
       "track_count": 19,
       "genre": "Rock",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0p4nmQO2msCgU4IF37Wi3j",
       "spotify_album_id": "7JxjNcaooYpX0JcfNQMxqs",
       "itunes_collection_id": 1626353802,
@@ -8276,7 +8276,7 @@
       "track_count": 11,
       "genre": "Hip-Hop",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6Ip8FS7vWT1uKkJSweANQK",
       "spotify_album_id": "4GrFuXwRmEBJec22p58fsD",
       "itunes_collection_id": 1839406091,
@@ -8295,7 +8295,7 @@
       "track_count": 42,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "6Q192DXotxtaysaqNPy5yR",
       "spotify_album_id": "3JW4P2Mt4E772Bov2eN0qH",
       "itunes_collection_id": 6796405530,
@@ -8390,7 +8390,7 @@
       "track_count": 40,
       "genre": "Pop",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "4yvcSjfu4PC0CYQyLy4wSq",
       "spotify_album_id": "2YA8gtgzLZaum0wOaHZq8T",
       "itunes_collection_id": 1686518532,
@@ -8409,7 +8409,7 @@
       "track_count": 34,
       "genre": "Dance",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "7f5Zgnp2spUuuzKplmRkt7",
       "spotify_album_id": "5ofMsLtz8HogkhrlTQ1UaG",
       "itunes_collection_id": 1250499235,
@@ -8428,7 +8428,7 @@
       "track_count": 21,
       "genre": "Pop",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "7guDJrEfX3qb6FEbdPA5qi",
       "spotify_album_id": "6YUCc2RiXcEKS9ibuZxjt0",
       "itunes_collection_id": 6829015491,
@@ -8447,7 +8447,7 @@
       "track_count": 16,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3GBPw9NK25X1Wt2OUvOwY3",
       "spotify_album_id": "2B9q4KPjOEYu885Keo9dfX",
       "itunes_collection_id": 1440857781,
@@ -8466,7 +8466,7 @@
       "track_count": 14,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "5LfGQac0EIXyAN8aUwmNAQ",
       "spotify_album_id": "2RNTBrSO8U8XjjEj9RVvZ5",
       "itunes_collection_id": 1440880887,
@@ -8485,7 +8485,7 @@
       "track_count": 35,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "45TgXXqMDdF8BkjA83OM7z",
       "spotify_album_id": "0pGGvcUT08FrwV0RJIIVA9",
       "itunes_collection_id": 1575641673,
@@ -8542,7 +8542,7 @@
       "track_count": 11,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "7rkW85dBwwrJtlHRDkJDAC",
       "spotify_album_id": "4JR29CNW14Zc4Z5vflxkoJ",
       "itunes_collection_id": 1440893988,
@@ -8561,7 +8561,7 @@
       "track_count": 36,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3yY2gUcIsjMr8hjo51PoJ8",
       "spotify_album_id": "38PSQu2ndRIMJSoZwho17z",
       "itunes_collection_id": 1257810218,
@@ -8580,7 +8580,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0ErzCpIMyLcjPiwT4elrtZ",
       "spotify_album_id": "4dsMe3EBC8xURaxMhyorgf",
       "itunes_collection_id": 1525254127,
@@ -8599,7 +8599,7 @@
       "track_count": 11,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0epOFNiUfyON9EYx7Tpr6V",
       "spotify_album_id": "2yNaksHgeMQM9Quse463b5",
       "itunes_collection_id": 266376953,
@@ -8618,7 +8618,7 @@
       "track_count": 16,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "2xiIXseIJcq3nG7C8fHeBj",
       "spotify_album_id": "7K8oIX4HQzK1WIrXoGOMpP",
       "itunes_collection_id": 266221870,
@@ -8637,7 +8637,7 @@
       "track_count": 19,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0ECwFtbIWEVNwjlrfc6xoL",
       "spotify_album_id": "5NMAdQPrKw5nutWnGEzfpn",
       "itunes_collection_id": 1293903288,
@@ -8675,7 +8675,7 @@
       "track_count": 11,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "5NGO30tJxFlKixkPSgXcFE",
       "spotify_album_id": "5W9OT0a5iZlBr83a9WMKFY",
       "itunes_collection_id": 1440673959,
@@ -8694,7 +8694,7 @@
       "track_count": 8,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "6USv9qhCn6zfxlBQIYJ9qs",
       "spotify_album_id": "05jbNkYoEQdjVDHEHtg1gY",
       "itunes_collection_id": 1494065882,
@@ -8713,7 +8713,7 @@
       "track_count": 24,
       "genre": "Pop",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0WwSkZ7LtFUFjGjMZBMt6T",
       "spotify_album_id": "6vgyxZaH5eLASSqm36uAcL",
       "itunes_collection_id": 1813832408,
@@ -8732,7 +8732,7 @@
       "track_count": 20,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "10exVja0key0uqUkk6LJRT",
       "spotify_album_id": "2biVG6BYnVVSwLYd1OjbPT",
       "itunes_collection_id": 1762713056,
@@ -8751,7 +8751,7 @@
       "track_count": 11,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0nmQIMXWTXfhgOBdNzhGOs",
       "spotify_album_id": "3Id3VUk9jSKBD1guNo1buF",
       "itunes_collection_id": 266023781,
@@ -8770,7 +8770,7 @@
       "track_count": 10,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "4LEiUm1SRbFMgfqnQTwUbQ",
       "spotify_album_id": "7EJ0OT5ZqybXxcYRa6mccM",
       "itunes_collection_id": 947059824,
@@ -8808,7 +8808,7 @@
       "track_count": 11,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "7iZtZyCzp3LItcw1wtPI3D",
       "spotify_album_id": "6eDx949ONWDCN0O22wFZf7",
       "itunes_collection_id": 1440815323,
@@ -8827,7 +8827,7 @@
       "track_count": 10,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "7pbDxGE6nQSZVfiFdq9lOL",
       "spotify_album_id": "5CNckxfLf4TCoMOoxgAU8l",
       "itunes_collection_id": 1480410681,
@@ -8846,7 +8846,7 @@
       "track_count": 18,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "35l9BRT7MXmM8bv2WDQiyB",
       "spotify_album_id": "2rhNQbqRNxiNQkDXTffe1V",
       "itunes_collection_id": 1631390001,
@@ -8884,7 +8884,7 @@
       "track_count": 16,
       "genre": "Alternative",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "49tQo2QULno7gxHutgccqF",
       "spotify_album_id": "0HiwsXForePsWdIZW6EEkK",
       "itunes_collection_id": 1440893646,
@@ -8903,7 +8903,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "1z7b1Pr1rSlvWRzsW3HOrS",
       "spotify_album_id": "0lUL92det7mZ4DaHYmiUEC",
       "itunes_collection_id": 1226725825,
@@ -8922,7 +8922,7 @@
       "track_count": 25,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2gBjLmx6zQnFGQJCAQpRgw",
       "spotify_album_id": "2jhm40NkyjYQoT7Sewa9jO",
       "itunes_collection_id": 1634734863,
@@ -8941,7 +8941,7 @@
       "track_count": 11,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "1w5Kfo2jwwIPruYS2UWh56",
       "spotify_album_id": "5B4PYA7wNN4WdEXdIJu58a",
       "itunes_collection_id": 425465247,
@@ -8998,7 +8998,7 @@
       "track_count": 12,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3gd8FJtBJtkRxdfbTu19U2",
       "spotify_album_id": "7JiCwyAcpDgK7tBwbhKgCR",
       "itunes_collection_id": 1771710636,
@@ -9017,7 +9017,7 @@
       "track_count": 14,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "2sSGPbdZJkaSE2AbcGOACx",
       "spotify_album_id": "03guxdOi12XJbnvxvxbpwG",
       "itunes_collection_id": 1733730985,
@@ -9036,7 +9036,7 @@
       "track_count": 38,
       "genre": "Electronic",
       "artist_genre": "Electronic",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "6nS5roXSAGhTGr34W6n7Et",
       "spotify_album_id": "6fay9e7IPkcaelB70hd7v3",
       "itunes_collection_id": 1545863926,
@@ -9055,7 +9055,7 @@
       "track_count": 32,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3Z02hBLubJxuFJfhacLSDc",
       "spotify_album_id": "2o2G49EPi4lua5zgxUKhLL",
       "itunes_collection_id": 1440823482,
@@ -9074,7 +9074,7 @@
       "track_count": 16,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3TOqt5oJwL9BE2NG9MEwDa",
       "spotify_album_id": "1ROVEUk4lc2vD4a0IN1TWS",
       "itunes_collection_id": 1006937448,
@@ -9093,7 +9093,7 @@
       "track_count": 21,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "3Y7RZ31TRPVadSFVy1o8os",
       "spotify_album_id": "0pV0Mx07aMApIpF19oSQgY",
       "itunes_collection_id": 1294890052,
@@ -9131,7 +9131,7 @@
       "track_count": 17,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "1gPhS1zisyXr5dHTYZyiMe",
       "spotify_album_id": "5Hs43ta4vAYKRRRR7DKjt9",
       "itunes_collection_id": 1086223780,
@@ -9150,7 +9150,7 @@
       "track_count": 15,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "4IVAbR2w4JJNJDDRFP3E83",
       "spotify_album_id": "7iwGw8ob3YLqZrbKzGFnHi",
       "itunes_collection_id": 1440897757,
@@ -9169,7 +9169,7 @@
       "track_count": 15,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "6kACVPfCOnqzgfEF5ryl0x",
       "spotify_album_id": "2BlL4Gv2DLPu8p58Wcmlm9",
       "itunes_collection_id": 1440811207,
@@ -9188,7 +9188,7 @@
       "track_count": 14,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "1r1uxoy19fzMxunt3ONAkG",
       "spotify_album_id": "5rcJ5xCMYYLCgGilFDKRZl",
       "itunes_collection_id": 1436646549,
@@ -9207,7 +9207,7 @@
       "track_count": 15,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "165ZgPlLkK7bf5bDoFc6Sb",
       "spotify_album_id": "5mi7FKaWE5CtcOjdyxScA7",
       "itunes_collection_id": 1440842682,
@@ -9226,7 +9226,7 @@
       "track_count": 16,
       "genre": "Alternative",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "67hb7towEyKvt5Z8Bx306c",
       "spotify_album_id": "5B6XfyHHYawyLkEvNvhSPh",
       "itunes_collection_id": 1449912306,
@@ -9245,7 +9245,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5BcAKTbp20cv7tC5VqPFoC",
       "spotify_album_id": "2pFX16u42q0e5F5vRmmzYT",
       "itunes_collection_id": 560097651,
@@ -9283,7 +9283,7 @@
       "track_count": 14,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "6x2LnllRG5uGarZMsD4iO8",
       "spotify_album_id": "0P8aZWnqAquGohixYHXoTL",
       "itunes_collection_id": 1440934527,
@@ -9302,7 +9302,7 @@
       "track_count": 45,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "7bu3H8JO7d0UbMoVzbo70s",
       "spotify_album_id": "3oieEL76lQ4dPAiGaAh7jw",
       "itunes_collection_id": 1636273554,
@@ -9321,7 +9321,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6PXS4YHDkKvl1wkIl4V8DL",
       "spotify_album_id": "1wCr7zhB4lMa2vZVhu4ty6",
       "itunes_collection_id": 1039458694,
@@ -9340,7 +9340,7 @@
       "track_count": 14,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3RNrq3jvMZxD9ZyoOZbQOD",
       "spotify_album_id": "0gsiszk6JWYwAyGvaTTud4",
       "itunes_collection_id": 1165630592,
@@ -9378,7 +9378,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5ndkK3dpZLKtBklKjxNQwT",
       "spotify_album_id": "6f06neONZ0xqqftlgtVP74",
       "itunes_collection_id": 368016701,
@@ -9454,7 +9454,7 @@
       "track_count": 10,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "0SwO7SWeDHJijQ3XNS7xEE",
       "spotify_album_id": "18FRVXUyoW1QQfwzi9PRC4",
       "itunes_collection_id": 264720008,
@@ -9473,7 +9473,7 @@
       "track_count": 22,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "15iVAtD3s3FsQR4w1v6M0P",
       "spotify_album_id": "1Czu4sLTqiIh9gz2valbYx",
       "itunes_collection_id": 1657546373,
@@ -9492,7 +9492,7 @@
       "track_count": 40,
       "genre": "Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "1G9G7WwrXka3Z1r7aIDjI7",
       "spotify_album_id": "1UsmQ3bpJTyK6ygoOOjG1r",
       "itunes_collection_id": 1774796485,
@@ -9549,7 +9549,7 @@
       "track_count": 22,
       "genre": "Afrobeats",
       "artist_genre": "Afrobeats",
-      "category": "pop",
+      "category": "world",
       "spotify_artist_id": "46pWGuE3dSwY3bMMXGBvVS",
       "spotify_album_id": "0nayxjaX54Frd7GsZq6Pbs",
       "itunes_collection_id": 1683358108,
@@ -9587,7 +9587,7 @@
       "track_count": 74,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "7t0rwkOPGlDPEhaOcVtOt9",
       "spotify_album_id": "1WiUiNwMz9AJvEFvYckR65",
       "itunes_collection_id": 1895994823,
@@ -9606,7 +9606,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6U3ybJ9UHNKEdsH7ktGBZ7",
       "spotify_album_id": "4rJDCELWL0fjdmN9Gn4f4g",
       "itunes_collection_id": 1652407604,
@@ -9625,7 +9625,7 @@
       "track_count": 14,
       "genre": "Indie Rock",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "6ltzsmQQbmdoHHbLZ4ZN25",
       "spotify_album_id": "4sD1qg4jwTZR4mvR4Iflk5",
       "itunes_collection_id": 1806531135,
@@ -9663,7 +9663,7 @@
       "track_count": 26,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5SXuuuRpukkTvsLuUknva1",
       "spotify_album_id": "5Co3CGD9lBQVNnn7q0px1g",
       "itunes_collection_id": 1651945753,
@@ -9682,7 +9682,7 @@
       "track_count": 28,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "19k8AgwwTSxeaxkOuCQEJs",
       "spotify_album_id": "2NqI5Hd3wWXNWUrZNuZvO9",
       "itunes_collection_id": 1772965592,
@@ -9701,7 +9701,7 @@
       "track_count": 10,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0rvjqX7ttXeg3mTy8Xscbt",
       "spotify_album_id": "7wV6OWKC33FFXZCb8BHAqm",
       "itunes_collection_id": 1640102583,
@@ -9720,7 +9720,7 @@
       "track_count": 18,
       "genre": "R&B/Soul",
       "artist_genre": "Alte",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "687cZJR45JO7jhk1LHIbgq",
       "spotify_album_id": "1FGGv0vvSTerGQ91Mkvf9p",
       "itunes_collection_id": 1750361972,
@@ -9731,7 +9731,7 @@
     {
       "rank": 525,
       "artist": "Sade",
-      "album": "Love",
+      "album": "Love Deluxe",
       "kworb_album": "Love Deluxe",
       "year": "1992",
       "release_date": "1992-10-26",
@@ -9739,12 +9739,12 @@
       "track_count": 9,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "47zz7sob9NUcODy0BTDvKx",
       "spotify_album_id": "2PfGKHtqEX58bHtkQxJnWG",
       "itunes_collection_id": 158796559,
       "image_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/18/c8/d7/18c8d7bc-8491-09e6-df0d-6e0a83ead680/mzi.wsikzifg.jpg/3000x3000bb.jpg",
-      "image_file": "album_art/Sade_Love_1992.jpg",
+      "image_file": "album_art/Sade_Love_Deluxe_1992.jpg",
       "match_score": 2.0
     },
     {
@@ -9758,7 +9758,7 @@
       "track_count": 10,
       "genre": "Rock",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3jOstUTkEu2JkjvRdBA5Gu",
       "spotify_album_id": "3hcrTu8zeynChXDOJt3lX2",
       "itunes_collection_id": 1890580956,
@@ -9777,7 +9777,7 @@
       "track_count": 10,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "13ZEDW6vyBF12HYcZRr4EV",
       "spotify_album_id": "35LcGAeeMwVeIJrDpB3Gkz",
       "itunes_collection_id": 1241483617,
@@ -9834,7 +9834,7 @@
       "track_count": 10,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "26T3LtbuGT1Fu9m0eRq5X3",
       "spotify_album_id": "5nJ9B1KiydXoYWAcyqlG76",
       "itunes_collection_id": 683346293,
@@ -9872,7 +9872,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6QtgPSJPSzcnn7dPZ4VINp",
       "spotify_album_id": "7gGJ9rNtigRF53dsFo48Wp",
       "itunes_collection_id": 1536950463,
@@ -9891,7 +9891,7 @@
       "track_count": 15,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "49bzE5vRBRIota4qeHtQM8",
       "spotify_album_id": "7JxinKKGD15yCs3MFWC9uP",
       "itunes_collection_id": 668424099,
@@ -9910,7 +9910,7 @@
       "track_count": 15,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "3qnGvpP8Yth1AqSBMqON5x",
       "spotify_album_id": "21KIagsx1ZvYcv0sVkEAWv",
       "itunes_collection_id": 1079234232,
@@ -9929,7 +9929,7 @@
       "track_count": 15,
       "genre": "Rock",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "762310PdDnwsDxAQxzQkfX",
       "spotify_album_id": "0HT8cy9nQThb3jKPwdGiLb",
       "itunes_collection_id": 1174246686,
@@ -9948,7 +9948,7 @@
       "track_count": 13,
       "genre": "Hip-Hop",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2rhFzFmezpnW82MNqEKVry",
       "spotify_album_id": "7IUuhPepxbtFmnTwclv3ct",
       "itunes_collection_id": 1836114491,
@@ -9986,7 +9986,7 @@
       "track_count": 21,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "5nGIFgo0shDenQYSE0Sn7c",
       "spotify_album_id": "1l60K3wSsZjJDfeAvnkZw5",
       "itunes_collection_id": 1709168452,
@@ -10005,7 +10005,7 @@
       "track_count": 9,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "74ASZWbe4lXaubB36ztrGX",
       "spotify_album_id": "6YabPKtZAjxwyWbuO9p4ZD",
       "itunes_collection_id": 201281514,
@@ -10024,7 +10024,7 @@
       "track_count": 13,
       "genre": "Contemporary Folk",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "74ASZWbe4lXaubB36ztrGX",
       "spotify_album_id": "0o1uFxZ1VTviqvNaYkTJek",
       "itunes_collection_id": 190758914,
@@ -10062,7 +10062,7 @@
       "track_count": 10,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0PFtn5NtBbbUNbU9EAmIWF",
       "spotify_album_id": "62U7xIHcID94o20Of5ea4D",
       "itunes_collection_id": 185716551,
@@ -10081,7 +10081,7 @@
       "track_count": 16,
       "genre": "Electronic",
       "artist_genre": "Electronic",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "6nxWCVXbOlEVRexSbLsTer",
       "spotify_album_id": "3YdcPn5JwV8GPkmfyv0dKg",
       "itunes_collection_id": 1885929732,
@@ -10119,7 +10119,7 @@
       "track_count": 8,
       "genre": "Metal",
       "artist_genre": "Metal",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "5M52tdBnJaKSvOpJGz8mfZ",
       "spotify_album_id": "6r7LZXAVueS5DqdrvXJJK7",
       "itunes_collection_id": 785232473,
@@ -10138,7 +10138,7 @@
       "track_count": 18,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6qxpnaukVayrQn6ViNvu9I",
       "spotify_album_id": "1XZtc4PTKO10b6B3vjwbWs",
       "itunes_collection_id": 1791802502,
@@ -10157,7 +10157,7 @@
       "track_count": 8,
       "genre": "Metal",
       "artist_genre": "Metal",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "6mdiAmATAx73kdxrNrnlao",
       "spotify_album_id": "5S3gls8Kjn8KVmqlIDEBbO",
       "itunes_collection_id": 1713862422,
@@ -10176,7 +10176,7 @@
       "track_count": 18,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3NPpFNZtSTHheNBaWC82rB",
       "spotify_album_id": "07MhkuCXC6XBQTDpXPRyBI",
       "itunes_collection_id": 1440846598,
@@ -10195,7 +10195,7 @@
       "track_count": 12,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "7gP3bB2nilZXLfPHJhMdvc",
       "spotify_album_id": "2wu3EA8IvohnL7Ik88Usl9",
       "itunes_collection_id": 435761204,
@@ -10233,7 +10233,7 @@
       "track_count": 13,
       "genre": "Pop",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "2sil8z5kiy4r76CRTXxBCA",
       "spotify_album_id": "4UMjBXcRqIgMZ1XumU2x5T",
       "itunes_collection_id": 1109658139,
@@ -10271,7 +10271,7 @@
       "track_count": 10,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "20qISvAhX20dpIbOOzGK3q",
       "spotify_album_id": "6oSHgr3TZJPCFshYUfBDqE",
       "itunes_collection_id": 662324135,
@@ -10290,7 +10290,7 @@
       "track_count": 14,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "70kkdajctXSbqSMJbQO424",
       "spotify_album_id": "7f6xPqyaolTiziKf5R5Z0c",
       "itunes_collection_id": 1440918116,
@@ -10366,7 +10366,7 @@
       "track_count": 30,
       "genre": "Alternative",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "4KWTAlx2RvbpseOGMEmROg",
       "spotify_album_id": "6yEuIwTQpciH1qtj7mP5GK",
       "itunes_collection_id": 1442996327,
@@ -10404,7 +10404,7 @@
       "track_count": 13,
       "genre": "Dance",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "4sTQVOfp9vEMCemLw50sbu",
       "spotify_album_id": "4QcXq4vTVN7dFb7bZa9jG2",
       "itunes_collection_id": 984746615,
@@ -10423,7 +10423,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "3Mcii5XWf6E0lrY3Uky4cA",
       "spotify_album_id": "71HM1CMYWeZzws8pyiEn46",
       "itunes_collection_id": 1440858596,
@@ -10518,7 +10518,7 @@
       "track_count": 70,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "22WZ7M8sxp5THdruNY3gXt",
       "spotify_album_id": "27DiJLrgQmrf28DO4cdwY3",
       "itunes_collection_id": 6834581014,
@@ -10537,7 +10537,7 @@
       "track_count": 13,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "4RddZ3iHvSpGV4dvATac9X",
       "spotify_album_id": "0BHa0ePkvGAVKymB4FU58m",
       "itunes_collection_id": 1450006102,
@@ -10556,7 +10556,7 @@
       "track_count": 18,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0NbfKEOTQCcwd6o7wSDOHI",
       "spotify_album_id": "4PrPbmm0gKvaD3rerOXFg8",
       "itunes_collection_id": 1440799117,
@@ -10575,7 +10575,7 @@
       "track_count": 18,
       "genre": "Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6fWVd57NKTalqvmjRd2t8Z",
       "spotify_album_id": "0g0nbeL6Yje5Loh78IyVls",
       "itunes_collection_id": 1721057627,
@@ -10594,7 +10594,7 @@
       "track_count": 13,
       "genre": "Southern Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "4MVyzYMgTwdP7Z49wAZHx0",
       "spotify_album_id": "3THuBNp86ScbTXwpTmAbdw",
       "itunes_collection_id": 1445734211,
@@ -10613,7 +10613,7 @@
       "track_count": 7,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0ONHkAv9pCAFxb0zJwDNTy",
       "spotify_album_id": "07bIdDDe3I3hhWpxU6tuBp",
       "itunes_collection_id": 1388853738,
@@ -10651,7 +10651,7 @@
       "track_count": 16,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "1Y8cdNmUJH7yBTd9yOvr5i",
       "spotify_album_id": "78r5vrR1Wf60JPgFQ1drwr",
       "itunes_collection_id": 266809606,
@@ -10670,7 +10670,7 @@
       "track_count": 25,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "3TVXtAsR1Inumwj472S9r4",
       "spotify_album_id": "1ATL5GLyefJaxhQzSPVrLX",
       "itunes_collection_id": 1418213110,
@@ -10689,7 +10689,7 @@
       "track_count": 21,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "3TVXtAsR1Inumwj472S9r4",
       "spotify_album_id": "2479Wl5cmBOwYtv7R2Lwoy",
       "itunes_collection_id": 1440642493,
@@ -10822,7 +10822,7 @@
       "track_count": 25,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "1Xyo4u8uXC1ZmMpatF05PJ",
       "spotify_album_id": "4ZyeHIgdujClXSjC2cSqSb",
       "itunes_collection_id": 1615127777,
@@ -10841,7 +10841,7 @@
       "track_count": 14,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "1Xyo4u8uXC1ZmMpatF05PJ",
       "spotify_album_id": "36yJ6fcaSCVsK1tybnNizj",
       "itunes_collection_id": 1440826239,
@@ -10917,7 +10917,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5K4W6rqBFWDnAN6FQUkS6x",
       "spotify_album_id": "7gsWAHLeT0w7es6FofOXk1",
       "itunes_collection_id": 1443063578,
@@ -10936,7 +10936,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5K4W6rqBFWDnAN6FQUkS6x",
       "spotify_album_id": "555YaDGJyzG0QkdImBtPFD",
       "itunes_collection_id": 1445865909,
@@ -10955,7 +10955,7 @@
       "track_count": 21,
       "genre": "Hip-Hop",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "5K4W6rqBFWDnAN6FQUkS6x",
       "spotify_album_id": "4Uv86qWpGTxf7fU7lG5X6F",
       "itunes_collection_id": 1412872568,
@@ -10974,7 +10974,7 @@
       "track_count": 19,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0Y5tJX1MQlPlqiwlOH1tJY",
       "spotify_album_id": "18NOKLkZETa4sWwLMIm0UZ",
       "itunes_collection_id": 1699712635,
@@ -10993,7 +10993,7 @@
       "track_count": 16,
       "genre": "Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0Y5tJX1MQlPlqiwlOH1tJY",
       "spotify_album_id": "4PWBTB6NYSKQwfo79I3prg",
       "itunes_collection_id": 1456176981,
@@ -11012,7 +11012,7 @@
       "track_count": 20,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "7dGJo4pcD2V6oG8kP0tJRR",
       "spotify_album_id": "5H0rjI1TW8F2tORPYMJXHJ",
       "itunes_collection_id": 1815859171,
@@ -11031,7 +11031,7 @@
       "track_count": 21,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "7dGJo4pcD2V6oG8kP0tJRR",
       "spotify_album_id": "1gUI4keDXbeSil6rwY9qUm",
       "itunes_collection_id": 1446625834,
@@ -11183,7 +11183,7 @@
       "track_count": 19,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2YZyLoL8N0Wb9xBt1NhZWg",
       "spotify_album_id": "3DGQ1iZ9XKUQxAUWjfC34w",
       "itunes_collection_id": 1440818890,
@@ -11202,7 +11202,7 @@
       "track_count": 17,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2YZyLoL8N0Wb9xBt1NhZWg",
       "spotify_album_id": "7ycBtnsMtyVbbwTfJwRjSP",
       "itunes_collection_id": 1440828886,
@@ -11221,7 +11221,7 @@
       "track_count": 12,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2YZyLoL8N0Wb9xBt1NhZWg",
       "spotify_album_id": "0hvT3yIEysuuvkK73vgdcW",
       "itunes_collection_id": 1781270319,
@@ -11240,7 +11240,7 @@
       "track_count": 18,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "246dkjvS1zLTtiykXe5h60",
       "spotify_album_id": "6trNtQUgC8cgbWcqoMYkOR",
       "itunes_collection_id": 1373516902,
@@ -11259,7 +11259,7 @@
       "track_count": 17,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "1RyvyyTE3xzB2ZywiAwp0i",
       "spotify_album_id": "4iqbFIdGOTzXeDtt9owjQn",
       "itunes_collection_id": 1737149923,
@@ -11278,7 +11278,7 @@
       "track_count": 11,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
       "spotify_album_id": "0RHX9XECH8IVI3LNgWDpmQ",
       "itunes_collection_id": 1122775993,
@@ -11297,7 +11297,7 @@
       "track_count": 10,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "4gzpq5DPGxSnKTe4SA8HAU",
       "spotify_album_id": "2Pf1AQbhW6mOIv6fsX6SAb",
       "itunes_collection_id": 1122773394,
@@ -11316,7 +11316,7 @@
       "track_count": 34,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4MCBfE4596Uoi2O4DtmEMz",
       "spotify_album_id": "5BabrsTZzvGJQgrAfLMM18",
       "itunes_collection_id": 1823849288,
@@ -11335,7 +11335,7 @@
       "track_count": 18,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "7bXgB6jMjp9ATFy66eO08Z",
       "spotify_album_id": "6df0qvkMXoyHGt9J8cujZb",
       "itunes_collection_id": 422045097,
@@ -11392,7 +11392,7 @@
       "track_count": 28,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0hCNtLu0JehylgoiP8L4Gh",
       "spotify_album_id": "22F5ZYY1sxoJjk6HzZfmC1",
       "itunes_collection_id": 1440818807,
@@ -11430,7 +11430,7 @@
       "track_count": 18,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "55Aa2cqylxrFIXC767Z865",
       "spotify_album_id": "1Do3y8IAcbYOToYQJnGwSO",
       "itunes_collection_id": 1440737099,
@@ -11449,7 +11449,7 @@
       "track_count": 54,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "53XhwfbYqKCa1cC15pYq2q",
       "spotify_album_id": "6gblom0Rg1ZWvhMI1w2RUU",
       "itunes_collection_id": 1641821680,
@@ -11468,7 +11468,7 @@
       "track_count": 11,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "15UsOTVnJzReFVN1VCnxy4",
       "spotify_album_id": "5VdyJkLe3yvOs0l4xXbWp0",
       "itunes_collection_id": 1274653476,
@@ -11487,7 +11487,7 @@
       "track_count": 21,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "7tYKF4w9nC0nq9CsPZTHyP",
       "spotify_album_id": "6FKP2O0oOvZlDkF0gyTjiJ",
       "itunes_collection_id": 1628387909,
@@ -11506,7 +11506,7 @@
       "track_count": 16,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "1URnnhqYAYcrqrcwql10ft",
       "spotify_album_id": "6guJZpZ52v4MrJKIH7tASl",
       "itunes_collection_id": 1447717361,
@@ -11658,7 +11658,7 @@
       "track_count": 27,
       "genre": "Country",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "6vWDO969PvNqNYHIOW5v0m",
       "spotify_album_id": "6BzxX6zkDsYKFJ04ziU5xQ",
       "itunes_collection_id": 1738363766,
@@ -11677,7 +11677,7 @@
       "track_count": 17,
       "genre": "R&B/Soul",
       "artist_genre": "R&B/Soul",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "6LuN9FCkKOj5PcnpouEgny",
       "spotify_album_id": "6KT8x5oqZJl9CcnM66hddo",
       "itunes_collection_id": 1455151397,
@@ -11696,7 +11696,7 @@
       "track_count": 89,
       "genre": "Hard Rock",
       "artist_genre": "Hard Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "6XyY86QOPPrYVGvF9ch6wz",
       "spotify_album_id": "0f7R0jf0pcTb6K6IVVPcMD",
       "itunes_collection_id": 1668484895,
@@ -11715,7 +11715,7 @@
       "track_count": 15,
       "genre": "Dance",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "7CajNmpbOovFoOoasH2HaY",
       "spotify_album_id": "2NgSxXlI2lFLAPG49soqlT",
       "itunes_collection_id": 1713469222,
@@ -11753,7 +11753,7 @@
       "track_count": 33,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "4oUHIQIBe0LHzYfvXNW4QM",
       "spotify_album_id": "1e2J1wYxM6KcpEHFDVXBke",
       "itunes_collection_id": 1818468614,
@@ -11772,7 +11772,7 @@
       "track_count": 37,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "4oUHIQIBe0LHzYfvXNW4QM",
       "spotify_album_id": "5IZ8sY5FjtL9hloXpv0XbD",
       "itunes_collection_id": 1802103958,
@@ -11791,7 +11791,7 @@
       "track_count": 21,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "6l3HvQ5sa6mXTsMTB19rO5",
       "spotify_album_id": "5FP9keIJnlSCKnkdVOf623",
       "itunes_collection_id": 1529510479,
@@ -11810,7 +11810,7 @@
       "track_count": 18,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4O15NlyKLIASxsJ0PrXPfz",
       "spotify_album_id": "7IyoGB8J31fvQDwGtHAq9m",
       "itunes_collection_id": 1501843464,
@@ -11924,7 +11924,7 @@
       "track_count": 15,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
       "spotify_album_id": "6wPXUmYJ9mOWrKlLzZ5cCa",
       "itunes_collection_id": 6781076388,
@@ -11943,7 +11943,7 @@
       "track_count": 16,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "1dfeR4HaWDbWqFHLkxsg1d",
       "spotify_album_id": "6Di4m5k1BtMJ0R44bWNutu",
       "itunes_collection_id": 6781080679,
@@ -12038,7 +12038,7 @@
       "track_count": 12,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "7Ln80lUS6He07XvHI8qqHH",
       "spotify_album_id": "6rsQnwaoJHxXJRCDBPkBRw",
       "itunes_collection_id": 251499221,
@@ -12057,7 +12057,7 @@
       "track_count": 13,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "7Ln80lUS6He07XvHI8qqHH",
       "spotify_album_id": "50Zz8CkIhATKUlQMbHO3k1",
       "itunes_collection_id": 111153953,
@@ -12076,7 +12076,7 @@
       "track_count": 26,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "2hlmm7s2ICUX0LVIhVFlZQ",
       "spotify_album_id": "6FfYIKA59pCFs2d1FB79Pq",
       "itunes_collection_id": 1524859942,
@@ -12133,7 +12133,7 @@
       "track_count": 14,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4V8LLVI7PbaPR0K2TGSxFF",
       "spotify_album_id": "2nkto6YNI4rUYTLqEwWJ3o",
       "itunes_collection_id": 1254572564,
@@ -12152,7 +12152,7 @@
       "track_count": 24,
       "genre": "Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4V8LLVI7PbaPR0K2TGSxFF",
       "spotify_album_id": "1GG6U2SSJPHO6XsFiBzxYv",
       "itunes_collection_id": 1679454273,
@@ -12190,7 +12190,7 @@
       "track_count": 107,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3WrFJ7ztbogyGnTHbHJFl2",
       "spotify_album_id": "1WMVvswNzB9i2UMh9svso5",
       "itunes_collection_id": 1436905161,
@@ -12209,7 +12209,7 @@
       "track_count": 68,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3WrFJ7ztbogyGnTHbHJFl2",
       "spotify_album_id": "3ICK3lBLOuStuhttDJOtnq",
       "itunes_collection_id": 6792047716,
@@ -12228,7 +12228,7 @@
       "track_count": 65,
       "genre": "Rock",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3WrFJ7ztbogyGnTHbHJFl2",
       "spotify_album_id": "1ntNLgaYCFCkeW4flGYlY2",
       "itunes_collection_id": 1435552131,
@@ -12247,7 +12247,7 @@
       "track_count": 63,
       "genre": "Psychedelic",
       "artist_genre": "Rock",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "3WrFJ7ztbogyGnTHbHJFl2",
       "spotify_album_id": "3PRoXYsngSwjEQWR5PsHWR",
       "itunes_collection_id": 1643394501,
@@ -12342,7 +12342,7 @@
       "track_count": 19,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "699OTQXzgjhIYAHMy9RyPD",
       "spotify_album_id": "7dAm8ShwJLFm9SaJ6Yc58O",
       "itunes_collection_id": 1381553184,
@@ -12361,7 +12361,7 @@
       "track_count": 17,
       "genre": "Pop",
       "artist_genre": "Pop",
-      "category": "pop",
+      "category": "rnb",
       "spotify_artist_id": "2h93pZq0e7k5yf4dywlkpM",
       "spotify_album_id": "392p3shh2jkxUxY2VHvlH8",
       "itunes_collection_id": 1440765580,
@@ -12380,7 +12380,7 @@
       "track_count": 15,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "3nFkdlSjzX9mRTtwJOzDYB",
       "spotify_album_id": "2CUT0104gySOIvqwtXeFsX",
       "itunes_collection_id": 1440932327,
@@ -12437,7 +12437,7 @@
       "track_count": 12,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3YQKmKGau1PzlVlkL1iodx",
       "spotify_album_id": "14onjcwGXJFQnTmmCnTUfQ",
       "itunes_collection_id": 585128397,
@@ -12456,7 +12456,7 @@
       "track_count": 14,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "3YQKmKGau1PzlVlkL1iodx",
       "spotify_album_id": "621cXqrTSSJi1WqDMSLmbL",
       "itunes_collection_id": 1422828208,
@@ -12475,7 +12475,7 @@
       "track_count": 39,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4kYSro6naA4h99UJvo89HB",
       "spotify_album_id": "0qJL6xmheW2HD1H0SWCxRh",
       "itunes_collection_id": 1848192456,
@@ -12494,7 +12494,7 @@
       "track_count": 18,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0L8ExT028jH3ddEcZwqJJ5",
       "spotify_album_id": "6deiaArbeoqp1xPEGdEKp1",
       "itunes_collection_id": 948438400,
@@ -12513,7 +12513,7 @@
       "track_count": 28,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "0L8ExT028jH3ddEcZwqJJ5",
       "spotify_album_id": "7xl50xr9NDkd3i2kBbzsNZ",
       "itunes_collection_id": 945562992,
@@ -12551,7 +12551,7 @@
       "track_count": 14,
       "genre": "Dance",
       "artist_genre": "Dance",
-      "category": "pop",
+      "category": "dance",
       "spotify_artist_id": "1vCWHaC5f2uS3yhpwWbIA6",
       "spotify_album_id": "5agaGRpUmK9tbmwJRERHtT",
       "itunes_collection_id": 1440834059,
@@ -12570,7 +12570,7 @@
       "track_count": 14,
       "genre": "Hip-Hop/Rap",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "4LLpKhyESsyAXpc4laK94U",
       "spotify_album_id": "1YZ3k65Mqw3G8FzYlW1mmp",
       "itunes_collection_id": 1501337739,
@@ -12589,7 +12589,7 @@
       "track_count": 34,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "40ZNYROS4zLfyyBSs2PGe2",
       "spotify_album_id": "7IouDrXPdAZwT1NzVV3vef",
       "itunes_collection_id": 1620257596,
@@ -12608,7 +12608,7 @@
       "track_count": 22,
       "genre": "Alternative",
       "artist_genre": "Alternative",
-      "category": "pop",
+      "category": "indie",
       "spotify_artist_id": "77SW9BnxLY8rJ0RciFqkHh",
       "spotify_album_id": "4Vl7pjtdrmtt425KSO0Qbl",
       "itunes_collection_id": 1848275435,
@@ -12646,7 +12646,7 @@
       "track_count": 19,
       "genre": "Country",
       "artist_genre": "Country",
-      "category": "pop",
+      "category": "country",
       "spotify_artist_id": "718COspgdWOnwOFpJHRZHS",
       "spotify_album_id": "0S9D5NIDp2YXhYwlvuJzqx",
       "itunes_collection_id": 1510448676,
@@ -12665,7 +12665,7 @@
       "track_count": 15,
       "genre": "R&B/Soul",
       "artist_genre": "Hip-Hop/Rap",
-      "category": "pop",
+      "category": "hiphop",
       "spotify_artist_id": "0z4gvV4rjIZ9wHck67ucSV",
       "spotify_album_id": "3VT8UskcBvp3C9xyHs6xjI",
       "itunes_collection_id": 1440742168,
@@ -12684,7 +12684,7 @@
       "track_count": 137,
       "genre": "Metal",
       "artist_genre": "Metal",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
       "spotify_album_id": "7CGhx630DIjdJqaBDVKc5j",
       "itunes_collection_id": 1275819392,
@@ -12703,7 +12703,7 @@
       "track_count": 193,
       "genre": "Metal",
       "artist_genre": "Metal",
-      "category": "pop",
+      "category": "rock",
       "spotify_artist_id": "2ye2Wgw4gimLv2eAKyk1NB",
       "spotify_album_id": "7h5xn0Olvx2p0eQcSt1Osy",
       "itunes_collection_id": 1572051816,

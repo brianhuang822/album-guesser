@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d12">
   <title>Album Guesser</title>
   <meta name="description"
         content="Guess the album from its cover. It starts as a 3×3 blur and sharpens with every clue — how few do you need?">
@@ -33,28 +34,45 @@
   <main>
     <div class="art-frame">
       <p id="loading" class="loading">Loading…</p>
-      <button id="start-clue" hidden>Start first clue ▶</button>
+      <button id="start-clue" hidden>Start first clue</button>
       <canvas id="art" hidden></canvas>
     </div>
-    <!-- Everything but the art. Invisible as a box normally
-         (display: contents); becomes the side rail in live mode. -->
+    <!-- Everything but the art. Not a box itself on phones
+         (display: contents); a side panel on wide screens. -->
     <div class="panel">
       <div class="nav-bar">
         <select id="genre" title="Genre: picks a random album from it"
                 aria-label="Genre"></select>
-        <button id="random">Random</button>
-        <input id="jump-input" type="number" min="1" placeholder="rank">
-        <button id="jump-go">Go</button>
-        <span class="sep" aria-hidden="true"></span>
+        <button id="random" title="Random album in this genre">Random</button>
+        <button id="live-toggle" title="Live mode: big art, no guess bar">Live</button>
+        <button id="settings-toggle" class="icon" title="Settings" aria-label="Settings"
+                aria-expanded="false" aria-controls="settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9m5 0h2M4 17h2m5 0h9"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="8.5" cy="17" r="2.5"/></svg>
+        </button>
+        <div id="settings" hidden>
+          <label id="timer-setting">Seconds per clue
+            <input id="timer-secs" type="number" min="3" max="600" value="10" inputmode="numeric">
+          </label>
+          <label>Go to album #
+            <input id="jump-input" type="number" min="1" inputmode="numeric">
+            <button id="jump-go">Go</button>
+          </label>
+        </div>
+      </div>
+      <div class="round-bar">
         <div id="progress" aria-hidden="true"></div>
-        <span id="stage-label"></span>
-        <span class="sep" aria-hidden="true"></span>
-        <span id="timer"></span>
-        <input id="timer-secs" type="number" min="3" max="600" value="10"
-               title="Seconds per clue">
-        <button id="timer-pause" title="Pause auto-advance">⏸</button>
-        <span class="sep" aria-hidden="true"></span>
-        <button id="live-toggle" title="Live mode: big art, side controls, no guess bar">Live</button>
+        <div class="status">
+          <span id="stage-label"></span>
+          <span id="album-id" title="Album number, for the answer page"></span>
+          <span class="spacer"></span>
+          <span id="lives" title="Wrong guesses left"></span>
+          <span id="timer"></span>
+          <button id="timer-pause" class="icon" title="Pause auto-advance"
+                  aria-label="Pause auto-advance">
+            <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>
+            <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>
+          </button>
+        </div>
       </div>
       <ul id="clues"></ul>
       <div id="answer" style="display: none">
@@ -63,20 +81,19 @@
         <p class="artist-name"></p>
         <p class="meta"></p>
         <p class="spotify-row"></p>
-        <p class="share-row"></p>
+        <p class="share-row"><button id="play-another">Play another</button></p>
       </div>
       <div class="controls">
         <div class="guess-wrap">
           <ul id="suggestions" hidden></ul>
           <input id="guess-input" type="text" autocomplete="off"
-                 placeholder="Your guess: artist – album">
+                 aria-label="Your guess" placeholder="Artist or album">
           <button id="guess-go">Guess</button>
-          <span id="lives" title="Wrong guesses left"></span>
         </div>
-        <button id="next">Next clue</button>
-      </div>
-      <div class="reveal-row">
-        <button id="reveal" class="danger">Reveal</button>
+        <div class="actions">
+          <button id="reveal" class="danger">Reveal</button>
+          <button id="next">Next clue</button>
+        </div>
       </div>
     </div>
   </main>
